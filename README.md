@@ -47,4 +47,6 @@ The [nail design consultation form](resources/nail-design-consultation-form.md) 
 
 The [coaching client portal checklist](resources/coaching-client-portal-checklist.md) gives coaches ten tests to run with sample client and coach accounts before buying or commissioning a portal. It includes a copyable scorecard and distinguishes demonstrated features from proposed build scope.
 
+The [used-car recon tracker](resources/used-car-recon-tracker.md) gives dealership teams a copyable handoff table, two separate elapsed-time measures and a worked example for spotting stalled units before frontline readiness.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
