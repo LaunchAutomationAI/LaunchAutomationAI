@@ -41,8 +41,10 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [ClaimPath for restoration teams](https://launchautomation.ai/experience/claimpath): property owners view claim updates while teams organize photos, inspections and sign-off.
 - [VenuePath for event venues](https://launchautomation.ai/experience/venuepath): guests start inquiries while coordinators track tours, proposals and confirmed events.
 
-## Free salon worksheet
+## Free worksheets and checklists
 
 The [nail design consultation form](resources/nail-design-consultation-form.md) is a copyable worksheet for recording a guest's design preferences, technician review and any time or price change before service. It includes a fictional filled example and does not require an account.
+
+The [coaching client portal checklist](resources/coaching-client-portal-checklist.md) gives coaches ten tests to run with sample client and coach accounts before buying or commissioning a portal. It includes a copyable scorecard and distinguishes demonstrated features from proposed build scope.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
