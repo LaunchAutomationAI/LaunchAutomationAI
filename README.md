@@ -32,5 +32,9 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [CoachCircle for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle): clients use weekly plans and private check-ins, with sharing under their control.
 - [PawPass for pet care](https://launchautomation.ai/experience/pawpass): families book daycare, boarding or grooming while staff track arrivals and room capacity.
 - [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people.
+- [ProofDrive for auto repair shops](https://launchautomation.ai/experience/proofdrive): customers review inspection photos and itemized estimates, then choose which repairs to approve.
+- [TeePilot for golf venues](https://launchautomation.ai/experience/teepilot): guests order refreshments from a hole or arrange pro shop pickup while staff review incoming requests.
+- [FitnessCircle for gyms and studios](https://launchautomation.ai/custom/membership-platform/fitnesscircle): new members plan a first week and prepare questions about classes and club terms.
+- [DentalCircle for dental practices](https://launchautomation.ai/custom/membership-platform/dentalcircle): patients prepare first visit questions and compare plan information without receiving clinical advice.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
