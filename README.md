@@ -36,5 +36,9 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [TeePilot for golf venues](https://launchautomation.ai/experience/teepilot): guests order refreshments from a hole or arrange pro shop pickup while staff review incoming requests.
 - [FitnessCircle for gyms and studios](https://launchautomation.ai/custom/membership-platform/fitnesscircle): new members plan a first week and prepare questions about classes and club terms.
 - [DentalCircle for dental practices](https://launchautomation.ai/custom/membership-platform/dentalcircle): patients prepare first visit questions and compare plan information without receiving clinical advice.
+- [TryOnThread for boutiques](https://launchautomation.ai/experience/tryonthread): shoppers save looks and fit preferences so stylists can review requests before the next fitting.
+- [ParkFlow for family entertainment venues](https://launchautomation.ai/experience/parkflow): families plan passes, attractions and parties while staff review admissions and session capacity.
+- [ClaimPath for restoration teams](https://launchautomation.ai/experience/claimpath): property owners view claim updates while teams organize photos, inspections and sign-off.
+- [VenuePath for event venues](https://launchautomation.ai/experience/venuepath): guests start inquiries while coordinators track tours, proposals and confirmed events.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
