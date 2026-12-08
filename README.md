@@ -24,4 +24,13 @@ Enter your current website address to see a home-page redesign preview on a lapt
 - [Free business guides and calculators](https://launchautomation.ai/guides)
 - [Contact Launch Automation](https://launchautomation.ai/contact)
 
+## Open product examples
+
+Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
+
+- [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite): guests compare polish shades and send requests from their station to the front desk.
+- [CoachCircle for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle): clients use weekly plans and private check-ins, with sharing under their control.
+- [PawPass for pet care](https://launchautomation.ai/experience/pawpass): families book daycare, boarding or grooming while staff track arrivals and room capacity.
+- [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
