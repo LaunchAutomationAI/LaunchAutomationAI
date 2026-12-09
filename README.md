@@ -54,4 +54,6 @@ The [coaching client portal checklist](resources/coaching-client-portal-checklis
 
 The [used-car recon tracker](resources/used-car-recon-tracker.md) gives dealership teams a copyable handoff table, two separate elapsed-time measures and a worked example for spotting stalled units before frontline readiness.
 
+The [home service dispatch handoff card](resources/home-service-dispatch-handoff.md) helps dispatchers record the current job, crew, blocker, next action and customer update when a visit changes. It includes a blank table and fictional late-job example.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
