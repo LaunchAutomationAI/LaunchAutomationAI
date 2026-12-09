@@ -58,4 +58,6 @@ The [home service dispatch handoff card](resources/home-service-dispatch-handoff
 
 The [sales role play manager scorecard](resources/sales-role-play-manager-scorecard.md) gives sales managers four observable criteria, a copyable two-reviewer card and a fictional example for a final human coaching decision.
 
+The [dealership vehicle lead handoff card](resources/dealership-vehicle-lead-handoff-card.md) keeps the exact listing, stock number, buyer question, contact permission and appointment state in one copyable record.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
