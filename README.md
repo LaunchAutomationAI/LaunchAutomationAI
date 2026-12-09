@@ -56,4 +56,6 @@ The [used-car recon tracker](resources/used-car-recon-tracker.md) gives dealersh
 
 The [home service dispatch handoff card](resources/home-service-dispatch-handoff.md) helps dispatchers record the current job, crew, blocker, next action and customer update when a visit changes. It includes a blank table and fictional late-job example.
 
+The [sales role play manager scorecard](resources/sales-role-play-manager-scorecard.md) gives sales managers four observable criteria, a copyable two-reviewer card and a fictional example for a final human coaching decision.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
