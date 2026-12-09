@@ -30,6 +30,7 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 - [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite): guests compare polish shades and send requests from their station to the front desk.
 - [CoachCircle for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle): clients use weekly plans and private check-ins, with sharing under their control.
+- [Cast Club for charter guests](https://launchautomation.ai/custom/membership-platform/castclub): guests prepare for future trips with crew lessons, a private catch log and a moderated community.
 - [PawPass for pet care](https://launchautomation.ai/experience/pawpass): families book daycare, boarding or grooming while staff track arrivals and room capacity.
 - [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people.
 - [DealerOps for car dealerships](https://launchautomation.ai/ai-command-center/dealerops): teams see leads, deals, inventory and vehicle reconditioning in one sample command center.
@@ -65,5 +66,7 @@ The [bilingual water treatment website checklist](resources/bilingual-water-trea
 The [hotel pre-arrival request handoff worksheet](resources/hotel-prearrival-request-handoff.md) helps front desk and reservations teams assign an owner, verify each request against the right source, record the guest reply and carry open work into the next shift. It includes a copyable request board and a fictional example.
 
 The [park day booking handoff card](resources/park-day-booking-handoff-card.md) helps family entertainment venues connect a guest pass, timed activities, party plans and a changed admission decision across the desk, gate and manager.
+
+The [charter guest between-trip plan](resources/charter-guest-between-trip-plan.md) gives charter operators a copyable five-moment member resource plan, a fictional example and a short handoff test before inviting guests.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
