@@ -44,3 +44,5 @@ Google's [LocalBusiness structured-data documentation](https://developers.google
 ## A real build example
 
 In the [Lucia Water Solutions website redesign](https://launchautomation.ai/custom/website-redesign/lucia-water-solutions), Launch Automation documented a rebuild from 12 English pages to 66 pages, with 33 English and 33 Spanish pages. The case records 15 dedicated area pages, six dedicated service pages, paired language annotations, and a tested contact flow. Those are published build details, not measured changes in rankings, leads, or revenue. The useful lesson is the review process: verify the actual service area, give each page a job, and test each language path end to end.
+
+For a fuller page planning worksheet that applies beyond water treatment, use the [bilingual service area website checklist](https://launchautomation.ai/guides/bilingual-service-area-website-checklist).
