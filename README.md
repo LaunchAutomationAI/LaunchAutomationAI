@@ -60,4 +60,6 @@ The [sales role play manager scorecard](resources/sales-role-play-manager-scorec
 
 The [dealership vehicle lead handoff card](resources/dealership-vehicle-lead-handoff-card.md) keeps the exact listing, stock number, buyer question, contact permission and appointment state in one copyable record.
 
+The [bilingual water treatment website checklist](resources/bilingual-water-treatment-website-checklist.md) helps local service teams verify their real service areas, English and Spanish page paths, contact forms and launch checks. It includes a copyable page audit table and a documented website build example.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
