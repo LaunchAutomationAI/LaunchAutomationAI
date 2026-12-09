@@ -64,4 +64,6 @@ The [bilingual water treatment website checklist](resources/bilingual-water-trea
 
 The [hotel pre-arrival request handoff worksheet](resources/hotel-prearrival-request-handoff.md) helps front desk and reservations teams assign an owner, verify each request against the right source, record the guest reply and carry open work into the next shift. It includes a copyable request board and a fictional example.
 
+The [park day booking handoff card](resources/park-day-booking-handoff-card.md) helps family entertainment venues connect a guest pass, timed activities, party plans and a changed admission decision across the desk, gate and manager.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
