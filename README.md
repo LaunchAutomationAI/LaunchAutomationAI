@@ -62,4 +62,6 @@ The [dealership vehicle lead handoff card](resources/dealership-vehicle-lead-han
 
 The [bilingual water treatment website checklist](resources/bilingual-water-treatment-website-checklist.md) helps local service teams verify their real service areas, English and Spanish page paths, contact forms and launch checks. It includes a copyable page audit table and a documented website build example.
 
+The [hotel pre-arrival request handoff worksheet](resources/hotel-prearrival-request-handoff.md) helps front desk and reservations teams assign an owner, verify each request against the right source, record the guest reply and carry open work into the next shift. It includes a copyable request board and a fictional example.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
