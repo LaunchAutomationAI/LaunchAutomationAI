@@ -50,6 +50,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [insurance holiday message send check](resources/insurance-holiday-message-send-check.md) gives agencies a copyable audience and approval board, three short message drafts and a final review before sending a seasonal note.
+
 The [nail design consultation form](resources/nail-design-consultation-form.md) is a copyable worksheet for recording a guest's design preferences, technician review and any time or price change before service. It includes a fictional filled example and does not require an account.
 
 The [coaching client portal checklist](resources/coaching-client-portal-checklist.md) gives coaches ten tests to run with sample client and coach accounts before buying or commissioning a portal. It includes a copyable scorecard and distinguishes demonstrated features from proposed build scope.
