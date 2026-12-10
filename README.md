@@ -80,4 +80,6 @@ The [law firm intake decision handoff](resources/law-firm-intake-decision-handof
 
 The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
+The [insurance quote follow-up handoff log](resources/insurance-quote-follow-up-handoff-log.md) gives an agency a copyable quote record, an owner and next-action check, and a fictional handoff example. It links the insurance quote follow-up guide and InsuranceOps example.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
