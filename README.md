@@ -58,6 +58,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [repair estimate revision worksheet](resources/repair-estimate-revision-worksheet.md) gives repair shops a copyable record for matching inspection evidence, customer decisions and the estimate revision the technician can act on. It includes a fictional approval handoff and a link to the ProofDrive demo.
+
 The [creator membership release promise board](resources/creator-membership-release-promise-board.md) helps creators define tier access, plan four releases and test what visitors and members can actually open. It links the exact CreatorCircle product example and membership cost guide.
 
 The [dental open chair handoff card](resources/dental-open-chair-handoff-card.md) gives a dental office a copyable opening review, contact permission check and final booking record. It links the exact DentalOps product example and uses no patient details.
