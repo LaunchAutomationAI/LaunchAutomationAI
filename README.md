@@ -42,6 +42,7 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [HospitalityCircle for hotels](https://launchautomation.ai/custom/membership-platform/hospitalitycircle): guests plan a stay, explore local experiences and send a private stay request; the planner does not confirm bookings.
 - [MemberCircle for associations](https://launchautomation.ai/custom/membership-platform/membercircle): chapters organize approvals, renewals, committees and volunteer work in a sample network.
 - [RetailCircle for shops](https://launchautomation.ai/custom/membership-platform/retailcircle): customers plan gifts and care for purchases while staff review private store requests.
+- [GatherCart for grocery stores](https://launchautomation.ai/experience/gathercart): shoppers turn recipes and occasions into store-specific lists while staff review product matches and help requests.
 - [TryOnThread for boutiques](https://launchautomation.ai/experience/tryonthread): shoppers save looks and fit preferences so stylists can review requests before the next fitting.
 - [ParkFlow for family entertainment venues](https://launchautomation.ai/experience/parkflow): families plan passes, attractions and parties while staff review admissions and session capacity.
 - [ClaimPath for restoration teams](https://launchautomation.ai/experience/claimpath): property owners view claim updates while teams organize photos, inspections and sign-off.
@@ -68,5 +69,7 @@ The [hotel pre-arrival request handoff worksheet](resources/hotel-prearrival-req
 The [park day booking handoff card](resources/park-day-booking-handoff-card.md) helps family entertainment venues connect a guest pass, timed activities, party plans and a changed admission decision across the desk, gate and manager.
 
 The [charter guest between-trip plan](resources/charter-guest-between-trip-plan.md) gives charter operators a copyable five-moment member resource plan, a fictional example and a short handoff test before inviting guests.
+
+The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
