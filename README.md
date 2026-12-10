@@ -58,6 +58,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [dental open chair handoff card](resources/dental-open-chair-handoff-card.md) gives a dental office a copyable opening review, contact permission check and final booking record. It links the exact DentalOps product example and uses no patient details.
+
 The [equipment rental return and readiness card](resources/equipment-rental-return-readiness-card.md) gives a rental yard a copyable return record, inspection hold and next-booking handoff. It links the exact FleetStage product example and equipment inspection guide.
 
 The [insurance holiday message send check](resources/insurance-holiday-message-send-check.md) gives agencies a copyable audience and approval board, three short message drafts and a final review before sending a seasonal note.
