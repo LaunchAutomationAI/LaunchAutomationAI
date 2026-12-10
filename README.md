@@ -14,8 +14,8 @@ Enter your current website address to see a home-page redesign preview on a lapt
 
 - [Custom websites and website redesigns](https://launchautomation.ai/custom)
 - [Website portfolio and case studies](https://launchautomation.ai/custom/case-studies)
-- [Custom business apps](https://launchautomation.ai/experience)
-- [Membership platforms](https://launchautomation.ai/custom/membership-platform)
+- [Experience Apps](https://launchautomation.ai/experience) let customers order, book or approve work from a browser and give staff a place to review requests. Projects start at 4,473 USD billed yearly or 497 USD billed monthly.
+- [Membership platforms](https://launchautomation.ai/custom/membership-platform) give members a branded place to sign in, use tools, and return for courses or events. Projects start at 2,673 USD billed yearly or 297 USD billed monthly.
 - [Launch OS](https://launchautomation.ai/launch-os): customers, tasks, notes and follow-ups in one workspace, with an AI assistant and unlimited team members. The plan is 197 USD per month; connected AI-provider usage is billed separately.
 - [Atlas AI](https://launchautomation.ai/atlas-ai): explore the business workspace, connected workflows and live product examples.
 - [Custom AI command centers](https://launchautomation.ai/ai-command-center): review industry examples and discuss the systems, workflows and scope your business needs.
@@ -23,6 +23,8 @@ Enter your current website address to see a home-page redesign preview on a lapt
 - [Instant lead-response tools](https://launchautomation.ai/instant)
 - [Free business guides and calculators](https://launchautomation.ai/guides)
 - [Contact Launch Automation](https://launchautomation.ai/contact)
+
+If you are choosing what to build first, [compare a website, Experience App and membership platform by the job your customers need to do](https://launchautomation.ai/which-launch-product#cmpAppT).
 
 ## Preview a ready-made website before paying
 
