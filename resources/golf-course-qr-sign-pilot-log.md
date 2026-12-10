@@ -31,4 +31,6 @@ The course, times and requests below are invented to show how to record a test. 
 4. Compare submitted requests with completed orders and record handoff time. A scan is not a sale.
 5. Remove or cover a sign immediately if its destination, menu or service instructions are wrong.
 
+If a sign takes golfers to merchandise for front-desk pickup, use the [golf pro shop online ordering checklist](https://launchautomation.ai/guides/golf-course-pro-shop-online-ordering-pickup) to test product options, stock checks and the order identifier the counter needs. Give the pickup queue its own owner when it shares a counter with food and drink orders.
+
 [Explore TeePilot](https://launchautomation.ai/experience/teepilot) for a public sample of hole-specific QR entry, a pro shop pickup path and a staff board. Its demo uses sample data and does not track golfers by GPS or charge a card. Real menus, stock, staffing, delivery rules, payment and integrations are defined for each venue. The [golf course ordering guide](https://launchautomation.ai/guides/golf-course-food-and-drink-ordering) covers the broader service pilot.
