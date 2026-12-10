@@ -74,6 +74,8 @@ The [charter guest between-trip plan](resources/charter-guest-between-trip-plan.
 
 The [golf course QR sign pilot log](resources/golf-course-qr-sign-pilot-log.md) helps a course team test each sign, menu window and staff handoff before putting QR ordering signs around a venue. It links the TeePilot product example and includes a fictional pilot record.
 
+The [event venue proposal change log](resources/event-venue-proposal-change-log.md) helps venue coordinators track changed requests, approval owners and the proposal version sent to a client. It links the VenuePath product example and the tour handoff guide.
+
 The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
