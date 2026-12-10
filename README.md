@@ -60,6 +60,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [retail order and service recovery card](resources/retail-order-service-recovery-card.md) helps store teams record a late order, pending return or unanswered product question with its source, owner and next customer update. It links the exact RetailOps product example and labels the demo data as fictional.
+
 The [hardware store project handoff card](resources/hardware-store-project-handoff-card.md) gives associates a copyable record for checking shopper measurements, material assumptions, product fit and aisle information before a list is used. It links the exact ProjectPath example and hardware store guide.
 
 The [missed call recovery check-in log](resources/missed-call-recovery-check-in-log.md) helps a small team compare missed calls, eligible text replies, appointments and paid customers over four weeks. It links the exact free calculator so the team can replace guesses with its own counts.
