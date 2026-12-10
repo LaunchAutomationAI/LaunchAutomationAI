@@ -50,6 +50,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [equipment rental return and readiness card](resources/equipment-rental-return-readiness-card.md) gives a rental yard a copyable return record, inspection hold and next-booking handoff. It links the exact FleetStage product example and equipment inspection guide.
+
 The [insurance holiday message send check](resources/insurance-holiday-message-send-check.md) gives agencies a copyable audience and approval board, three short message drafts and a final review before sending a seasonal note.
 
 The [nail design consultation form](resources/nail-design-consultation-form.md) is a copyable worksheet for recording a guest's design preferences, technician review and any time or price change before service. It includes a fictional filled example and does not require an account.
