@@ -24,6 +24,14 @@ Enter your current website address to see a home-page redesign preview on a lapt
 - [Free business guides and calculators](https://launchautomation.ai/guides)
 - [Contact Launch Automation](https://launchautomation.ai/contact)
 
+## Preview a ready-made website before paying
+
+Launch Automation builds ready-made websites for insurance agents, real estate agents and individual car sales consultants. Pick a design and review a live preview with your details before entering a card. Published plans are 397 USD billed yearly or 47 USD billed monthly, with hosting, SSL and routine updates included.
+
+- [Insurance agent websites](https://launchautomation.ai/websites/insurance) include a quote request form.
+- [Real estate agent websites](https://launchautomation.ai/websites/real-estate) offer five designs and optional listing add-ons.
+- [Personal websites for car sales consultants](https://launchautomation.ai/websites/car-sales) offer five designs with contact and booking options.
+
 ## Open product examples
 
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
