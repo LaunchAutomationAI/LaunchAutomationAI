@@ -72,6 +72,8 @@ The [park day booking handoff card](resources/park-day-booking-handoff-card.md) 
 
 The [charter guest between-trip plan](resources/charter-guest-between-trip-plan.md) gives charter operators a copyable five-moment member resource plan, a fictional example and a short handoff test before inviting guests.
 
+The [golf course QR sign pilot log](resources/golf-course-qr-sign-pilot-log.md) helps a course team test each sign, menu window and staff handoff before putting QR ordering signs around a venue. It links the TeePilot product example and includes a fictional pilot record.
+
 The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
