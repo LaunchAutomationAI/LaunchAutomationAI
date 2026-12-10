@@ -60,6 +60,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [hardware store project handoff card](resources/hardware-store-project-handoff-card.md) gives associates a copyable record for checking shopper measurements, material assumptions, product fit and aisle information before a list is used. It links the exact ProjectPath example and hardware store guide.
+
 The [missed call recovery check-in log](resources/missed-call-recovery-check-in-log.md) helps a small team compare missed calls, eligible text replies, appointments and paid customers over four weeks. It links the exact free calculator so the team can replace guesses with its own counts.
 
 The [repair estimate revision worksheet](resources/repair-estimate-revision-worksheet.md) gives repair shops a copyable record for matching inspection evidence, customer decisions and the estimate revision the technician can act on. It includes a fictional approval handoff and a link to the ProofDrive demo.
