@@ -60,6 +60,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [missed call recovery check-in log](resources/missed-call-recovery-check-in-log.md) helps a small team compare missed calls, eligible text replies, appointments and paid customers over four weeks. It links the exact free calculator so the team can replace guesses with its own counts.
+
 The [repair estimate revision worksheet](resources/repair-estimate-revision-worksheet.md) gives repair shops a copyable record for matching inspection evidence, customer decisions and the estimate revision the technician can act on. It includes a fictional approval handoff and a link to the ProofDrive demo.
 
 The [creator membership release promise board](resources/creator-membership-release-promise-board.md) helps creators define tier access, plan four releases and test what visitors and members can actually open. It links the exact CreatorCircle product example and membership cost guide.

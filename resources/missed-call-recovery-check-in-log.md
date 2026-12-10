@@ -1,0 +1,26 @@
+# Missed call recovery check-in log
+
+Use this blank weekly log to test whether a missed-call text-back process is creating useful conversations. Record totals only. Keep phone numbers, message content, names, and customer details in your approved business system.
+
+## Before the first week
+
+Write down what counts as a missed call, a new caller, a reply, an appointment, and a paid customer. Keep those definitions for four weeks so the totals are comparable. Review permission to text and opt-out handling with the person responsible for your phone system before sending anything.
+
+| Week | Missed calls | Eligible new callers | Texts sent | Replies | Appointments booked | Paid new customers | Opt-outs |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |
+| 3 |  |  |  |  |  |  |  |
+| 4 |  |  |  |  |  |  |  |
+
+An eligible new caller is a missed caller your team may contact under its own rules and records. Keep existing customers, wrong numbers, and callers without the required permission out of that count. A reply is a conversation, not a sale. Count a paid customer only when the business actually records a sale.
+
+## The weekly review
+
+1. Check that every text sent had an eligible caller and that each opt-out was honored. Correct the process before increasing volume.
+2. Compare replies with appointments and paid customers. If replies do not turn into bookings, read a sample of conversations in the approved system and check whether the next step was clear.
+3. Record the monthly cost of the software, phone number, messages, and any other coverage. Do not treat a zero software fee as a zero total cost.
+4. Update the assumptions in the [free missed-call text-back calculator](https://launchautomation.ai/guides/missed-call-text-back-calculator) with your own missed-call count, share of new callers, close rate, sale value, gross margin, estimated recovery share, and total coverage cost.
+5. Compare the calculator's estimate with what actually happened. Do not report estimated sales as booked or paid revenue.
+
+This log is a planning aid. It does not send messages, determine whether consent exists, or guarantee any response or sale. Launch Automation's [Instant Lead Response](https://launchautomation.ai/instant) is a separate paid service; this worksheet and the calculator are free to use without signing up.
