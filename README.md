@@ -76,6 +76,8 @@ The [golf course QR sign pilot log](resources/golf-course-qr-sign-pilot-log.md) 
 
 The [event venue proposal change log](resources/event-venue-proposal-change-log.md) helps venue coordinators track changed requests, approval owners and the proposal version sent to a client. It links the VenuePath product example and the tour handoff guide.
 
+The [law firm intake decision handoff](resources/law-firm-intake-decision-handoff.md) helps staff route an inquiry through conflict review, consultation and engagement decisions. It links the LegalOps example and cites American Bar Association intake guidance.
+
 The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
