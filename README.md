@@ -58,6 +58,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [creator membership release promise board](resources/creator-membership-release-promise-board.md) helps creators define tier access, plan four releases and test what visitors and members can actually open. It links the exact CreatorCircle product example and membership cost guide.
+
 The [dental open chair handoff card](resources/dental-open-chair-handoff-card.md) gives a dental office a copyable opening review, contact permission check and final booking record. It links the exact DentalOps product example and uses no patient details.
 
 The [equipment rental return and readiness card](resources/equipment-rental-return-readiness-card.md) gives a rental yard a copyable return record, inspection hold and next-booking handoff. It links the exact FleetStage product example and equipment inspection guide.
