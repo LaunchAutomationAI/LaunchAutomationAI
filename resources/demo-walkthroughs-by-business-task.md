@@ -38,4 +38,16 @@ Start with document collection and staff handoffs. Give the business owner one p
 
 Try one missing or wrong-period document. Write down what the owner should see, who should review the replacement and how a second reviewer can verify the original source. These are separate demos. Use the [funding document review handoff card](funding-document-review-handoff.md) to test how those steps would connect in your planned setup.
 
+## Pet care before the first visit
+
+Use a fictional first-day daycare booking. The family needs to know what to bring, and the care team needs to know whether the pet can be checked in. Give each role the same scenario and decide what each needs to see. The demos use separate sample records.
+
+| When you need | Demo to open | What to test |
+| --- | --- | --- |
+| To see what happens at arrival | [PawPass for families and staff](https://launchautomation.ai/experience/pawpass?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Choose the Care team view and open Check-in. Find one sample arrival and see where staff check vaccination status before taking the next step. |
+| To check an intake request against capacity | [Pet Ops for care teams](https://launchautomation.ai/ai-command-center/petops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Compare the Intake Desk with the Room Board. Check whether the vaccination record, room availability and responsible provider are visible before confirming a stay. |
+| To help families prepare before arrival | [Good Paws Club for members](https://launchautomation.ai/custom/membership-platform/goodpawsclub?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open the member view and look for the first-day worksheet or packing planner. See whether a family can find it without calling the desk. |
+
+Try the same question in all three views. If the vaccination record is still missing on arrival, can the family see what to bring, can the care team see what needs review, and can the lead tell who owns the next step? The [daycare handoff checklist](https://launchautomation.ai/guides/pet-daycare-check-in-and-pickup-checklist) gives you a place to record the answers.
+
 After the test, write down three things: who owns the next step, what the other person needs to see and what should happen when a record is incomplete. Those answers are a practical starting point when you scope your own build.
