@@ -26,4 +26,16 @@ Pick a task below. Open the demo, follow one sample record and check what happen
 | A dealership seeing which vehicle is still being prepared for sale | [DealerOps for dealerships](https://launchautomation.ai/ai-command-center/dealerops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Find a sample unit in inventory and check its reconditioning stage before you treat it as ready. |
 | A retailer deciding who should handle an open service issue | [RetailOps for specialty stores](https://launchautomation.ai/ai-command-center/retailops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Pick the store owner view and find the record behind an open service issue. |
 
+## How can I use AI in a funding business?
+
+Start with document collection and staff handoffs. Give the business owner one place to see what is missing, give staff a queue with an assigned reviewer, and have a person verify any AI-generated summary against the source documents before using it. Run the test with a fictional application. Keep document readiness and application decisions separate.
+
+| When you need | Demo to open | What to test |
+| --- | --- | --- |
+| Owners to prepare before speaking with a broker | [FundingCircle member portal](https://launchautomation.ai/custom/membership-platform/fundingcircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Switch to the member view and find the Document Room Checklist. Note which item an owner would need to prepare next. |
+| Applicants to see the status of an open request | [FundFlow Experience App](https://launchautomation.ai/experience/fundflow?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open **My funding**, then switch to the staff **Pipeline**. Compare the applicant's next step with the issue staff must review. |
+| Reviewers to see who owns a file | [Capital Ops command center](https://launchautomation.ai/ai-command-center/capitalops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open the **Document Review Desk** and find the file in the **Readiness Pipeline**. Check who owns it, what is holding it and when it is due. |
+
+Try one missing or wrong-period document. Write down what the owner should see, who should review the replacement and how a second reviewer can verify the original source. These are separate demos. Use the [funding document review handoff card](funding-document-review-handoff.md) to test how those steps would connect in your planned setup.
+
 After the test, write down three things: who owns the next step, what the other person needs to see and what should happen when a record is incomplete. Those answers are a practical starting point when you scope your own build.
