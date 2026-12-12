@@ -74,3 +74,13 @@ Use a fictional water-damage job with an inspection booked for Tuesday. The crew
 | A homeowner to see the next step without calling | [ClaimPath homeowner and project manager views](https://launchautomation.ai/experience/claimpath?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open My claims and the project manager's claims queue. Compare what the homeowner can see with the details the team uses to prepare the update. |
 
 For the handoff, write down the previous time, the proposed time, who will confirm it and when the homeowner will hear back. Say whether the new time is proposed or confirmed. The demos use separate sample records. Use the [restoration customer update template](https://launchautomation.ai/guides/restoration-customer-update-checklist) to draft the message and the [homeowner update test card](restoration-homeowner-update-test-card.md) to review what each role should see.
+
+## What can outdoor guests do between guided trips?
+
+An outdoor membership can give a guest a place to review a lesson, keep a private trip log and join the next guide-led session. Ask a first-time guest to try the same three steps in every membership demo you compare.
+
+1. **Find one next step.** Give the member a fictional trip they finished last week. Can they find the next lesson or session from the member home? Ask them to explain what they would come back for.
+2. **Tell a seat from a place on the waitlist.** Open Trailhead talks and compare an event with open seats with a session that has a waitlist. Ask what reminder the member should receive, who owns the schedule and which membership tier can see the replay.
+3. **Keep personal notes separate.** Find the private trip log, then switch to the shared community. Decide which kinds of posts need a guide's review and where the outfitter will publish current instructions for a booked trip.
+
+[Try the Trailbound member demo](https://launchautomation.ai/custom/membership-platform/trailbound?utm_source=github&utm_medium=referral&utm_campaign=trailbound_between_trips#demo) using sample records. Use the [outfitter condition report review card](outfitter-condition-report-review-card.md) to test the moderation step and the [guided trip preparation guide](https://launchautomation.ai/guides/guided-outdoor-trip-preparation-checklist) to plan the separate handoff to booked guests.
