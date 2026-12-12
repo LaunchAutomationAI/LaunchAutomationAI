@@ -17,6 +17,18 @@ Record each result as Pass, Needs confirmation, or Missing. Use fictional data o
 
 **Fictional example.** An agency finds the right quote form in two taps and confirms the mobile layout. The preview cannot show where an auto inquiry goes, so the agency marks routing Needs confirmation. Before ordering, it asks the provider to show a test inquiry arriving in the auto team's queue and identify the backup recipient.
 
+## When is a custom insurance website worth quoting?
+
+Ask for a custom quote when a feature you need goes beyond the template, such as an interactive calculator or separate educational pages for different products. Pick one feature and ask the provider to show how a visitor would use it and how you would update it after launch.
+
+| Feature to try | What to confirm |
+| --- | --- |
+| Planning calculator | Enter sample values on a phone. Check the units, assumptions and results. Ask who can update the assumptions when they change. |
+| Product education page | Ask someone to find a specific answer, such as how an annuity works. Check whether they can get from that answer to the right contact or appointment. |
+| Bilingual content, if needed | Switch languages on a product page and a contact form. Check whether labels, disclosures and confirmation messages are available in both languages. |
+
+The [Lighthouse Legacy Strategies case study](https://launchautomation.ai/custom/website-redesign/lighthouse-legacy-strategies) shows a life insurance and annuity website built with planning calculators and educational answers. Use it to choose which features to test in your own preview.
+
 ## Is monthly or yearly billing cheaper for an insurance website?
 
 Launch Automation's ready-made insurance website is 47 USD month to month or 397 USD billed yearly. The setup fee is zero. A domain is separate. You can review a working preview before paying.
