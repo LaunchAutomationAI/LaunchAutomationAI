@@ -60,6 +60,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [funding document review handoff](resources/funding-document-review-handoff.md) gives funding teams a copyable test for replacement uploads, reviewer ownership and the status an applicant can see. It links to the FundFlow and Capital Ops demos.
+
 The [grooming drop-off change card](resources/grooming-drop-off-change-card.md) helps a front desk and groomer record changes to a first visit, confirm the owner's approval and carry an open pickup question into the next shift.
 
 The [nail salon station request response card](resources/nail-salon-station-request-response-card.md) helps staff confirm a guest's shade or refreshment request, name the next owner and keep separate requests from being marked complete together. It links the exact PolishSuite example.
