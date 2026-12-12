@@ -15,6 +15,8 @@ Write down what counts as a missed call, a new caller, a reply, an appointment, 
 
 An eligible new caller is a missed caller your team may contact under its own rules and records. Keep existing customers, wrong numbers, and callers without the required permission out of that count. A reply is a conversation, not a sale. Count a paid customer only when the business actually records a sale.
 
+For wording, start with the [missed-call reply examples](https://launchautomation.ai/guides/what-to-text-when-you-miss-a-call). They distinguish a known caller who left a message from an unknown number. If someone asks why they received a text, use the [missed-call text explanation](https://launchautomation.ai/guides/why-did-i-get-a-text-after-a-missed-call) to check what your business should explain and how a recipient can verify the sender. Do not use a template as permission to contact someone.
+
 ## The weekly review
 
 1. Check that every text sent had an eligible caller and that each opt-out was honored. Correct the process before increasing volume.
