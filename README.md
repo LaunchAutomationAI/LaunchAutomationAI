@@ -129,6 +129,8 @@ The [law firm intake decision handoff](resources/law-firm-intake-decision-handof
 
 The [property match review card](resources/brokerage-property-match-review-card.md) helps a real estate agent record buyer-stated criteria, explain each listing match or mismatch, and verify unknown facts before a shortlist or tour is confirmed. It links the exact EstateOps example and labels its listing connection as simulated.
 
+The [association officer access handoff card](resources/association-officer-access-handoff-card.md) gives chapter leaders a copyable role transfer record and three access tests for renewals, dual roles and directory privacy. It links the exact MemberCircle example.
+
 The [grocery catalog match check](resources/grocery-catalog-match-check.md) helps a store team test whether recipe ingredients map to the right pack sizes and aisles, record uncertain substitutions and assign catalog corrections before a shopper relies on a list.
 
 The [insurance quote follow-up handoff log](resources/insurance-quote-follow-up-handoff-log.md) gives an agency a copyable quote record, an owner and next-action check, and a fictional handoff example. It links the insurance quote follow-up guide and InsuranceOps example.
