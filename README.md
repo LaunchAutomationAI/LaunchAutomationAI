@@ -65,6 +65,7 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [Cast Club for charter guests](https://launchautomation.ai/custom/membership-platform/castclub): guests prepare for future trips with crew lessons, a private catch log and a moderated community.
 - [PawPass for pet care](https://launchautomation.ai/experience/pawpass): families book daycare, boarding or grooming while staff track arrivals and room capacity.
 - [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people.
+- [AgencyOps for digital agencies](https://launchautomation.ai/ai-command-center/agencyops): teams review client scope, accept delivery handoffs and check launches against the agreed work.
 - [TaxOps for tax and bookkeeping practices](https://launchautomation.ai/ai-command-center/taxops): teams track client documents, review and filing stages without preparing or filing returns in the workspace.
 - [DealerOps for car dealerships](https://launchautomation.ai/ai-command-center/dealerops): teams see leads, deals, inventory and vehicle reconditioning in one sample command center.
 - [ServiceOps for home service companies](https://launchautomation.ai/ai-command-center/serviceops): teams coordinate calls, estimates, dispatch, crews and jobs in a sample workspace.
@@ -82,6 +83,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [VenuePath for event venues](https://launchautomation.ai/experience/venuepath): guests start inquiries while coordinators track tours, proposals and confirmed events.
 
 ## Free worksheets and checklists
+
+The [agency client change request decision card](resources/agency-client-change-request-decision-card.md) helps an agency compare a new request with the signed scope, record the manager's decision and give delivery one accepted handoff. It includes a fictional example and links the exact AgencyOps product and sample demo.
 
 The [tax practice document readiness handoff](resources/tax-practice-document-readiness-handoff.md) gives staff five fictional cases to test missing items, wrong-year uploads, reviewer changes and filing responses before choosing a workspace. It links the exact TaxOps example and distinguishes working demo features from planned connections.
 
