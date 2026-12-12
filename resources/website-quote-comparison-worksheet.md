@@ -33,6 +33,20 @@ Launch Automation reviewed these published starting plans on December 12, 2026. 
 
 Compare three dates alongside the price: when you can review a working site, when the first payment is due, and when the approved site can launch. Ask the provider to list what it needs from you before each date. For SEO, get the launch work and ongoing work itemized so you can compare the two quotes on the same basis.
 
+## What does no setup fee mean for the first payment?
+
+A provider can charge no setup fee and still collect a monthly payment at the start. Ask when the first payment is due, what it buys and what happens if you stop. These are examples of published monthly offers checked December 12, 2026. Compare the same pages, maintenance and ownership rights before choosing.
+
+| Published offer | Monthly starting price | First 12 months at that rate | What to verify before paying |
+| --- | ---: | ---: | --- |
+| [Launch Automation ready-made website](https://launchautomation.ai/websites) | 47 USD | 564 USD | For insurance, real estate and individual car sales. Review a personalized preview before payment. Monthly cancellation requires 30 days of written notice. |
+| [Sitewell Basic](https://sitewellco.com/pricing) | 59 USD | 708 USD | Up to five pages and one hour of edits per month. Ask when the first subscription payment is collected and what a site-file buyout costs. |
+| [Launch Automation Custom Website](https://launchautomation.ai/custom#pricing) | 97 USD | 1,164 USD | Review a working preview before approving a paid plan. The monthly plan has a three-month minimum, totaling 291 USD at the starting price. |
+| [WithWings Launch](https://www.withwings.dev/pay-monthly/) | 129 USD | 1,548 USD | The provider lists 3 to 5 pages and one update per month at its international USD price. It says the first month is paid before work starts. Ask about the minimum term. |
+| [Azurv Website Plan](https://azurv.com/) | 149 USD | 1,788 USD | The provider lists a preview before payment, routine updates and monthly cancellation. Ask how domain registration transfers if you leave. |
+
+Totals assume 12 payments at the shown rate and exclude taxes and optional additions. Enter the quoted setup fee and any change at renewal in the [website cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=first_website_payment_worksheet). If paying before you can review the work is a concern, use the [first-payment checklist](https://launchautomation.ai/guides/website-with-no-upfront-cost#answer) to compare the written terms.
+
 ## Try a sample comparison
 
 These are fictional quotes. Quote A has 600 USD in setup, 45 USD each month, and a 20 USD annual domain charge. It totals 1,160 USD in year one and 560 USD in year two if prices stay the same. Quote B has no setup charge, 90 USD each month, and includes the domain for year one. If the domain renews at 20 USD, Quote B totals 1,080 USD in year one and 1,100 USD in year two. Over three years, Quote A totals 2,280 USD and Quote B totals 3,280 USD if the second-year costs repeat. Quote B costs less in year one, and Quote A costs 1,000 USD less over three years.
