@@ -12,7 +12,7 @@ Launch Automation builds websites, browser-based Experience Apps, membership pla
 | A branded place for members to sign in, use tools or attend events | [Explore membership platforms](https://launchautomation.ai/custom/membership-platform) for courses, resources and private member areas. Projects start at 2,673 USD billed yearly or 297 USD billed monthly. |
 | One place to ask questions about your work and review the next action | [Try an AI command center](https://launchautomation.ai/ai-command-center) using sample records. Launch Automation scopes the workflows and systems with you. Plans start at 497 USD per month. |
 
-[Compare first-year website costs](https://launchautomation.ai/guides/how-much-should-a-small-business-website-cost) or [see the website portfolio](https://launchautomation.ai/custom/case-studies).
+[Compare two website quotes with the free cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=profile_website_calculator). Enter the build fee, recurring costs and any renewal price to see first-year, renewal and three-year totals. [See the website portfolio](https://launchautomation.ai/custom/case-studies).
 
 ## Preview a redesign of your website
 
@@ -42,7 +42,7 @@ Launch Automation builds ready-made websites for insurance agents, real estate a
 
 ## Open product examples
 
-[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md), from salon and charter apps to member portals and team dashboards.
+[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md). Follow a [sample real estate buyer from an inquiry to an assigned agent](resources/demo-walkthroughs-by-business-task.md#from-a-real-estate-website-inquiry-to-an-assigned-agent), or test an app for a salon, charter operator or pet care team.
 
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
 
