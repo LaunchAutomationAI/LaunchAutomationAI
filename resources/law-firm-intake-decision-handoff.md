@@ -11,6 +11,14 @@ An inquiry can arrive through a form, call or referral before a lawyer decides w
 
 Use a reference number in shared status views and limit access to the underlying details under the firm's rules. A staff member can record that a review is **in progress**; only the firm's designated professional should decide the conflict question. Keep the engagement decision separate from a scheduled consultation, a sent agreement, or a payment. The firm should set the exact steps and wording for its jurisdiction and practice.
 
+### Worked example with fictional data
+
+| Inquiry reference | Received and channel | Identity and conflict-check details requested under firm policy | Conflict review owner and status | Consultation decision owner | Engagement decision and required documents | Next contact owner and due date |
+| --- | --- | --- | --- | --- | --- | --- |
+| LF-014 | Monday, web form | Intake staff requested the names the firm's reviewer needs; one related-party name is still missing | Designated reviewer: in review, no clearance recorded | Intake lead: hold scheduling decision | Pending; no agreement sent and no payment requested | Intake lead: ask for the missing name using the approved private channel, then update the reviewer |
+
+The next staff member can see the open question and its owner without treating the inquiry as accepted. In a real matter, keep names, narratives, documents and reviewer notes in the firm's approved private system. If the firm later declines the inquiry, record who approved the response and what the prospective client was told, following the firm's policy. This example does not decide a conflict or create an attorney-client relationship.
+
 ## Five checks before handing off the inquiry
 
 1. **Who is the decision owner?** Route the inquiry to the person authorized to review conflicts and the person authorized to accept or decline work. Record both names or roles.
