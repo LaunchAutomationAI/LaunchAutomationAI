@@ -26,3 +26,5 @@ These are fictional quotes. Quote A has 600 USD in setup, 45 USD each month, and
 Open the [first-year website cost calculator](https://launchautomation.ai/guides/how-much-should-a-small-business-website-cost#cost-calculator) to use your own numbers. Compare [ready-made website plans](https://launchautomation.ai/websites) with [custom website plans](https://launchautomation.ai/custom) using the same launch and renewal assumptions.
 
 If a quote advertises no upfront cost, [check what you can preview and when you start paying](https://launchautomation.ai/guides/website-with-no-upfront-cost) before comparing it with another plan.
+
+For a real example of how the payment count changes the comparison, use the [insurance website monthly and yearly billing worksheet](insurance-website-template-test-card.md#is-monthly-or-yearly-billing-cheaper-for-an-insurance-website).

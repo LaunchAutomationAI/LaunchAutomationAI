@@ -17,4 +17,16 @@ Record each result as Pass, Needs confirmation, or Missing. Use fictional data o
 
 **Fictional example.** An agency finds the right quote form in two taps and confirms the mobile layout. The preview cannot show where an auto inquiry goes, so the agency marks routing Needs confirmation. Before ordering, it asks the provider to show a test inquiry arriving in the auto team's queue and identify the backup recipient.
 
+## Is monthly or yearly billing cheaper for an insurance website?
+
+Launch Automation's ready-made insurance website is 47 USD month to month or 397 USD billed yearly. The setup fee is zero. A domain is separate. You can review a working preview before paying.
+
+| Payments in your comparison | Monthly plan total | Annual plan total |
+| --- | ---: | ---: |
+| Eight monthly payments or one annual payment | 376 USD | 397 USD |
+| Nine monthly payments or one annual payment | 423 USD | 397 USD |
+| Twelve monthly payments or one annual payment | 564 USD | 397 USD |
+
+If you keep the site for a full year, annual billing costs 167 USD less at these rates. The monthly plan lets you cancel with 30 days of written notice. For a shorter project, confirm the last payment due under that notice period, then add the domain and any optional work to both quotes.
+
 If you want Launch Automation to handle the build and updates, [compare the current insurance website plans](https://launchautomation.ai/websites/insurance#insurance-buyer-answer).
