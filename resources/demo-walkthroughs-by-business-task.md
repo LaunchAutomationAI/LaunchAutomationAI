@@ -51,3 +51,15 @@ Use a fictional first-day daycare booking. The family needs to know what to brin
 Try the same question in all three views. If the vaccination record is still missing on arrival, can the family see what to bring, can the care team see what needs review, and can the lead tell who owns the next step? The [daycare handoff checklist](https://launchautomation.ai/guides/pet-daycare-check-in-and-pickup-checklist) gives you a place to record the answers.
 
 After the test, write down three things: who owns the next step, what the other person needs to see and what should happen when a record is incomplete. Those answers are a practical starting point when you scope your own build.
+
+## From a real estate website inquiry to an assigned agent
+
+Use a fictional buyer who wants a three-bedroom home, has a move date in mind and asks whether a Saturday tour is possible. Test what the buyer can share at each stage and what an agent must confirm before calling the tour booked.
+
+| When you need | Start here | What to check |
+| --- | --- | --- |
+| A public place for a buyer to see your services and contact you | [Real estate website designs](https://launchautomation.ai/websites/real-estate?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#templates) | Open a design on your phone. Find the buyer inquiry or booking path and check how many taps it takes. Stop before sending an inquiry. |
+| A private place for the buyer to work through their next steps | [EstateCircle member demo](https://launchautomation.ai/custom/membership-platform/estatecircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open the buyer action plan and look for where the buyer can prepare questions before requesting a conversation. |
+| A brokerage view for assigning the next action | [EstateOps brokerage demo](https://launchautomation.ai/ai-command-center/estateops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Start with the sample question about tour requests with no assigned agent. Check the record behind the answer and who can confirm the appointment. |
+
+The examples use separate sample records. Use the [property match review card](brokerage-property-match-review-card.md) to record what the buyer asked for, what an agent verified and who owns the next step. The demos do not include a live MLS connection.
