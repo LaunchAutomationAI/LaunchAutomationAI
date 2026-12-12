@@ -12,7 +12,7 @@ Launch Automation builds websites, browser-based Experience Apps, membership pla
 | A branded place for members to sign in, use tools or attend events | [Explore membership platforms](https://launchautomation.ai/custom/membership-platform) for courses, resources and private member areas. Projects start at 2,673 USD billed yearly or 297 USD billed monthly. |
 | One place to ask questions about your work and review the next action | [Try an AI command center](https://launchautomation.ai/ai-command-center) using sample records. Launch Automation scopes the workflows and systems with you. Plans start at 497 USD per month. |
 
-[Compare two website quotes with the free cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=profile_website_calculator). Enter the build fee, recurring costs and any renewal price to see first-year, renewal and three-year totals. [See the website portfolio](https://launchautomation.ai/custom/case-studies).
+[Compare two website quotes with the free cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=profile_website_calculator). Enter the build fee, recurring costs and any renewal price to see first-year, renewal and three-year totals. [Compare five published monthly offers and when you first pay](resources/website-quote-comparison-worksheet.md#what-does-no-setup-fee-mean-for-the-first-payment). [See the website portfolio](https://launchautomation.ai/custom/case-studies).
 
 ## Preview a redesign of your website
 
@@ -56,7 +56,7 @@ Launch Automation owns the site design and code during the subscription. You kee
 
 ## Open product examples
 
-[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md). Follow a [sample real estate buyer from an inquiry to an assigned agent](resources/demo-walkthroughs-by-business-task.md#from-a-real-estate-website-inquiry-to-an-assigned-agent), or [test an inspection reschedule with sample restoration records](resources/demo-walkthroughs-by-business-task.md#when-a-restoration-inspection-has-to-move).
+[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md). Follow a [sample real estate buyer from an inquiry to an assigned agent](resources/demo-walkthroughs-by-business-task.md#from-a-real-estate-website-inquiry-to-an-assigned-agent), [test an inspection reschedule with sample restoration records](resources/demo-walkthroughs-by-business-task.md#when-a-restoration-inspection-has-to-move), or [see what members can do between guided outdoor trips](resources/demo-walkthroughs-by-business-task.md#what-can-outdoor-guests-do-between-guided-trips).
 
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
 
