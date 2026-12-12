@@ -112,4 +112,6 @@ The [grocery catalog match check](resources/grocery-catalog-match-check.md) help
 
 The [insurance quote follow-up handoff log](resources/insurance-quote-follow-up-handoff-log.md) gives an agency a copyable quote record, an owner and next-action check, and a fictional handoff example. It links the insurance quote follow-up guide and InsuranceOps example.
 
+The [insurance education portal test card](resources/insurance-education-portal-test-card.md) gives agencies five tests for private notes, agent handoffs and carrier servicing before they commission a build.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
