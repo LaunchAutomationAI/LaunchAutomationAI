@@ -24,3 +24,5 @@ Record optional add-ons on a separate line. Keep a cancellation fee or buyout pr
 These are fictional quotes. Quote A has 600 USD in setup, 45 USD each month, and a 20 USD annual domain charge. It totals 1,160 USD in year one and 560 USD in year two if prices stay the same. Quote B has no setup charge, 90 USD each month, and includes the domain for year one. If the domain renews at 20 USD, Quote B totals 1,080 USD in year one and 1,100 USD in year two. The lower first-year price can cost more over two years.
 
 Open the [first-year website cost calculator](https://launchautomation.ai/guides/how-much-should-a-small-business-website-cost#cost-calculator) to use your own numbers. Compare [ready-made website plans](https://launchautomation.ai/websites) with [custom website plans](https://launchautomation.ai/custom) using the same launch and renewal assumptions.
+
+If a quote advertises no upfront cost, [check what you can preview and when you start paying](https://launchautomation.ai/guides/website-with-no-upfront-cost) before comparing it with another plan.
