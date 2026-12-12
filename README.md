@@ -116,4 +116,6 @@ The [insurance quote follow-up handoff log](resources/insurance-quote-follow-up-
 
 The [insurance education portal test card](resources/insurance-education-portal-test-card.md) gives agencies five tests for private notes, agent handoffs and carrier servicing before they commission a build.
 
+The [restoration homeowner update test card](resources/restoration-homeowner-update-test-card.md) helps restoration teams compare staff and homeowner views before they put live claims, photos and inspection updates into a portal.
+
 You can also explore our public [AI Command Center Starter](https://github.com/LaunchAutomationAI/ai-command-center-starter), a reusable starting point for organizing AI-assisted work.
