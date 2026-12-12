@@ -15,3 +15,9 @@ Start with a fictional customer who asked for a proposal on Monday and is waitin
 Mark each step Pass, Needs confirmation or Missing. A reminder or summary is useful only if the owner can find the source and tell which action is still open.
 
 You can explore the [Launch OS product tour](https://launchautomation.ai/launch-os#tour) to see the workspace and industry views. If the workflow fits, [check the current plan](https://launchautomation.ai/launch-os#pricing) before signing up.
+
+## Try the showing-request example
+
+Open the [Launch OS product tour](https://launchautomation.ai/launch-os?utm_source=github&utm_medium=referral&utm_campaign=launch_os_workspace_test#tour) or go straight to the [public real estate workspace preview](https://os.launchautomation.ai/demo?industry=real_estate#industry-preview). The preview uses sample records and opens without signup.
+
+In the real estate board, select **Showing requests** and find the sample request waiting on the listing agent. Record the status and how the board shows that it needs attention. Open the extended brokerage walkthrough to explore a sample staff role and see how tasks show a person and due date. Before comparing tools, decide what the agent should be able to confirm and what needs to go back to a teammate.
