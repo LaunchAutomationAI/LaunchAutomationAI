@@ -19,6 +19,20 @@ Compare offers for the same site. Give each provider the same list of pages, for
 
 Record optional add-ons on a separate line. Keep a cancellation fee or buyout price in a separate exit scenario unless you plan to incur it. If taxes or processing fees apply, use the same assumptions for both offers.
 
+## Compare published custom website plans
+
+Launch Automation reviewed these published starting plans on December 12, 2026. The comparison uses 12 payments at the advertised monthly rate before optional work, domain charges or tax. The providers serve different needs. Ask each one to price the same site before comparing a project.
+
+| Provider and plan | Starting monthly price | Initial monthly commitment | First 12 months at that rate | Scope to compare |
+| --- | ---: | ---: | ---: | --- |
+| [Launch Automation Custom Websites](https://launchautomation.ai/custom#pricing) | 97 USD | 3 months, 291 USD | 1,164 USD | Working preview before payment, with hosting, SEO and routine changes included. |
+| [ONEOAK custom website subscription](https://oneoakwebdesign.com/) | 150 USD | 12 months, 1,800 USD | 1,800 USD | Hand-coded site with hosting and edits. Larger projects have custom pricing. |
+| [EzPz Professional Website](https://www.ezpzsites.com/pricing/) | 150 USD | 12 months, 1,800 USD | 1,800 USD | Up to five main pages with hosting, a standard contact form and updates to existing content. |
+| [Lumiave Essentials](https://www.lumiave.com/pricing/) | 150 USD | 9 months, 1,350 USD | 1,800 USD | Custom design, hosting and foundational search setup. Content campaigns are a separate tier. |
+| [Oak Harbor website subscription](https://oakharborwebdesigns.com/) | 175 USD | 12 months, 2,100 USD | 2,100 USD | Entry price for a five-page site with hosting and edits. Larger sites are quoted separately. |
+
+Compare three dates alongside the price: when you can review a working site, when the first payment is due, and when the approved site can launch. Ask the provider to list what it needs from you before each date. For SEO, get the launch work and ongoing work itemized so you can compare the two quotes on the same basis.
+
 ## Try a sample comparison
 
 These are fictional quotes. Quote A has 600 USD in setup, 45 USD each month, and a 20 USD annual domain charge. It totals 1,160 USD in year one and 560 USD in year two if prices stay the same. Quote B has no setup charge, 90 USD each month, and includes the domain for year one. If the domain renews at 20 USD, Quote B totals 1,080 USD in year one and 1,100 USD in year two. The lower first-year price can cost more over two years.
