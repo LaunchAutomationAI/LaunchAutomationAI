@@ -60,6 +60,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [gym first week orientation handoff card](resources/gym-first-week-orientation-handoff-card.md) helps a front desk track a new member's class or orientation question, check the right source and name who owes the reply. It links the exact FitnessCircle example.
+
 The [funding document review handoff](resources/funding-document-review-handoff.md) gives funding teams a copyable test for replacement uploads, reviewer ownership and the status an applicant can see. It links to the FundFlow and Capital Ops demos.
 
 The [grooming drop-off change card](resources/grooming-drop-off-change-card.md) helps a front desk and groomer record changes to a first visit, confirm the owner's approval and carry an open pickup question into the next shift.
