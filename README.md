@@ -66,6 +66,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [website quote comparison worksheet](resources/website-quote-comparison-worksheet.md) helps a small business compare first-year costs, renewal charges, included SEO work and what it can transfer if it leaves.
+
 The [gym first week orientation handoff card](resources/gym-first-week-orientation-handoff-card.md) helps a front desk track a new member's class or orientation question, check the right source and name who owes the reply. It links the exact FitnessCircle example.
 
 The [funding document review handoff](resources/funding-document-review-handoff.md) gives funding teams a copyable test for replacement uploads, reviewer ownership and the status an applicant can see. It links to the FundFlow and Capital Ops demos.
