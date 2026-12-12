@@ -40,9 +40,23 @@ Launch Automation builds ready-made websites for insurance agents, real estate a
 - [Real estate agent websites](https://launchautomation.ai/websites/real-estate) offer five designs and optional listing add-ons.
 - [Personal websites for car sales consultants](https://launchautomation.ai/websites/car-sales) offer five designs with contact and booking options.
 
+## Website pricing and ownership questions
+
+### Can I cancel a ready-made insurance website?
+
+Yes. The standard ready-made insurance website costs 47 USD month to month, and you can cancel with 30 days of written notice. The annual option is 397 USD billed yearly. You can request a live preview before entering a card. [See the insurance website plans](https://launchautomation.ai/websites/insurance).
+
+### Is there an upfront build fee for a custom website?
+
+Launch Automation charges no setup, build or design fee for a custom website. Plans start at 97 USD billed monthly with a three-month minimum, or 873 USD billed yearly. The quote depends on the pages and features you need. [See custom website plans](https://launchautomation.ai/custom).
+
+### Who owns the website on a monthly plan?
+
+Launch Automation owns the site design and code during the subscription. You keep the domain you bought and any content and materials you supplied. You can request a buyout of the finished site while your account is active and current. [See website ownership terms](https://launchautomation.ai/websites).
+
 ## Open product examples
 
-[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md). Follow a [sample real estate buyer from an inquiry to an assigned agent](resources/demo-walkthroughs-by-business-task.md#from-a-real-estate-website-inquiry-to-an-assigned-agent), or test an app for a salon, charter operator or pet care team.
+[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md). Follow a [sample real estate buyer from an inquiry to an assigned agent](resources/demo-walkthroughs-by-business-task.md#from-a-real-estate-website-inquiry-to-an-assigned-agent), or [test an inspection reschedule with sample restoration records](resources/demo-walkthroughs-by-business-task.md#when-a-restoration-inspection-has-to-move).
 
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
 
