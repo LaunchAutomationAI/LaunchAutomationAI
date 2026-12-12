@@ -1,21 +1,27 @@
 # Launch Automation
 
-We build custom websites, browser-based business apps, AI command centers, CRM systems, and practical automations for organizations across the United States.
+Launch Automation builds websites, browser-based Experience Apps, membership platforms and AI command centers for businesses.
 
-Our work connects strategy, design, development, lead capture, appointment booking, follow-up, and ongoing support so businesses can respond faster and operate with less manual work.
+## Find the right starting point
+
+| What do you need? | What Launch Automation offers |
+| --- | --- |
+| A low-cost website for an insurance agent, real estate agent or individual car sales consultant | [Preview a ready-made website](https://launchautomation.ai/websites) with your details before paying. Plans start at 397 USD billed yearly or 47 USD billed monthly. |
+| A custom website with SEO included | [Explore custom website plans](https://launchautomation.ai/custom) with hosting, routine changes and SEO included. Plans start at 873 USD billed yearly or 97 USD billed monthly with a three-month minimum on the monthly option. |
+| An app customers can use to book, order or approve work | [Try an Experience App](https://launchautomation.ai/experience) and look at the customer and staff views. Projects start at 4,473 USD billed yearly or 497 USD billed monthly. |
+| A branded place for members to sign in, use tools or attend events | [Explore membership platforms](https://launchautomation.ai/custom/membership-platform) for courses, resources and private member areas. Projects start at 2,673 USD billed yearly or 297 USD billed monthly. |
+| One place to ask questions about your work and review the next action | [Try an AI command center](https://launchautomation.ai/ai-command-center) using sample records. Launch Automation scopes the workflows and systems with you. Plans start at 497 USD per month. |
+
+[Compare first-year website costs](https://launchautomation.ai/guides/how-much-should-a-small-business-website-cost) or [see the website portfolio](https://launchautomation.ai/custom/case-studies).
 
 ## Preview a redesign of your website
 
 [See your free website redesign and SEO report](https://launchautomation.ai/redesign?utm_source=github&utm_medium=referral&utm_campaign=redesign_launch_20261118).
 
-Enter your current website address to see a home-page redesign preview on a laptop and phone, with two free preview revisions and an SEO report. No email or card is required for the preview, and your current website stays unchanged. A finished working website and full SEO work are available through a paid plan.
+Enter your current website address to see a home-page redesign preview on a laptop and phone, with two free preview revisions and an SEO report. No email or card is required for the preview. A finished website and full SEO work are available through a paid plan.
 
-## Explore our work
+## Explore our other tools
 
-- [Custom websites and website redesigns](https://launchautomation.ai/custom)
-- [Website portfolio and case studies](https://launchautomation.ai/custom/case-studies)
-- [Experience Apps](https://launchautomation.ai/experience) let customers order, book or approve work from a browser and give staff a place to review requests. Projects start at 4,473 USD billed yearly or 497 USD billed monthly.
-- [Membership platforms](https://launchautomation.ai/custom/membership-platform) give members a branded place to sign in, use tools, and return for courses or events. Projects start at 2,673 USD billed yearly or 297 USD billed monthly.
 - [Launch OS](https://launchautomation.ai/launch-os): customers, tasks, notes and follow-ups in one workspace, with an AI assistant and unlimited team members. The plan is 197 USD per month; connected AI-provider usage is billed separately.
 - [Atlas AI](https://launchautomation.ai/atlas-ai): explore the business workspace, connected workflows and live product examples.
 - [Custom AI command centers](https://launchautomation.ai/ai-command-center): review industry examples and discuss the systems, workflows and scope your business needs.
