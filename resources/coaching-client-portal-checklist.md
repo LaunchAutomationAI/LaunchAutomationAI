@@ -114,4 +114,6 @@ The [International Coaching Federation's Coaching Platform Standards v1.1](https
 
 ## Try one example, then confirm the production scope
 
+If you are still choosing a platform, use the [Kajabi versus custom coaching membership comparison](https://launchautomation.ai/guides/kajabi-vs-custom-coaching-membership-platform) before running the scorecard. Pick the same paid program in both options and compare the member access, coach permissions and ongoing admin work.
+
 The [CoachCircle membership platform for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle) publicly shows weekly plans, optional check-in sharing, programs, session entitlements, events and separate member and owner views. Its open demo uses fictional data and does not process real payments. You can use those views to practice the checklist, then ask which permissions, checkout behavior, notifications, integrations, export rules and support terms would be included in your actual build. Get the answers in writing before moving real clients.

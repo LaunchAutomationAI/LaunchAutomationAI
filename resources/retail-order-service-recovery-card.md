@@ -24,4 +24,6 @@ In the same test, a return request is approved by a manager, but the payment sys
 2. **Decision:** Is the owner named, and is a manager approval recorded where the store requires one?
 3. **Customer reply:** Does the reply state only what is verified, with a next check time if the answer is still pending?
 
+If a case passes to the next shift, record who will check it next and when the customer should hear back. Use the [retail order and service recovery checklist](https://launchautomation.ai/guides/retail-order-service-recovery-checklist) to define separate handoffs for late orders, return decisions and unanswered product questions.
+
 The [RetailOps store command center](https://launchautomation.ai/ai-command-center/retailops) shows a sample service recovery queue beside customer and stock context. Its public Juniper & Co. demo uses fictional records. Store systems, payment confirmation and customer messaging connections must be agreed and tested for each real implementation.
