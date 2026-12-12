@@ -99,6 +99,8 @@ The [dental open chair handoff card](resources/dental-open-chair-handoff-card.md
 
 The [dental first-visit question handoff card](resources/dental-first-visit-question-handoff-card.md) helps staff route a new patient's practical, scheduling, cost and clinical questions to the right owner before a visit. It links the exact DentalCircle membership example and keeps real patient details in approved practice systems.
 
+The [outfitter condition report review card](resources/outfitter-condition-report-review-card.md) helps guides test how dated observations are reviewed, how old posts are archived, and which details stay in a member’s private trip log.
+
 The [health practice referral status handoff card](resources/health-practice-referral-status-handoff-card.md) helps an administrative team distinguish a sent referral, confirmed receipt, appointment and source-confirmed result. It links the exact HealthOps example and keeps patient details and clinical decisions in approved care systems.
 
 The [equipment rental return and readiness card](resources/equipment-rental-return-readiness-card.md) gives a rental yard a copyable return record, inspection hold and next-booking handoff. It links the exact FleetStage product example and equipment inspection guide.
