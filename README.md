@@ -42,6 +42,8 @@ Launch Automation builds ready-made websites for insurance agents, real estate a
 
 ## Open product examples
 
+[Choose a live demo by the task you want to test](resources/demo-walkthroughs-by-business-task.md), from salon and charter apps to member portals and team dashboards.
+
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
 
 - [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite): guests compare polish shades and send requests from their station to the front desk.
