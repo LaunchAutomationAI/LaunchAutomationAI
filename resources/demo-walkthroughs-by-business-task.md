@@ -63,3 +63,14 @@ Use a fictional buyer who wants a three-bedroom home, has a move date in mind an
 | A brokerage view for assigning the next action | [EstateOps brokerage demo](https://launchautomation.ai/ai-command-center/estateops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Start with the sample question about tour requests with no assigned agent. Check the record behind the answer and who can confirm the appointment. |
 
 The examples use separate sample records. Use the [property match review card](brokerage-property-match-review-card.md) to record what the buyer asked for, what an agent verified and who owns the next step. The demos do not include a live MLS connection.
+
+## When a restoration inspection has to move
+
+Use a fictional water-damage job with an inspection booked for Tuesday. The crew's route changes, and Thursday morning is a proposed replacement. Compare what the restoration team needs to decide with what the homeowner needs to hear.
+
+| When you need | Start here | What to check |
+| --- | --- | --- |
+| A coordinator to find the job and check the schedule | [RestorationOps for restoration teams](https://launchautomation.ai/ai-command-center/restorationops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open Intake Triage to find a sample job, then open Inspection Calendar. Identify who should confirm the replacement time and what the coordinator needs to check first. |
+| A homeowner to see the next step without calling | [ClaimPath homeowner and project manager views](https://launchautomation.ai/experience/claimpath?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open My claims and the project manager's claims queue. Compare what the homeowner can see with the details the team uses to prepare the update. |
+
+For the handoff, write down the previous time, the proposed time, who will confirm it and when the homeowner will hear back. Say whether the new time is proposed or confirmed. The demos use separate sample records. Use the [restoration customer update template](https://launchautomation.ai/guides/restoration-customer-update-checklist) to draft the message and the [homeowner update test card](restoration-homeowner-update-test-card.md) to review what each role should see.
