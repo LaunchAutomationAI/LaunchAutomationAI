@@ -1,0 +1,7 @@
+Check,Evidence to record,Vendor A,Vendor B
+Answer and source,"Invoice selected, amount due and the source record you could open.",,
+Permission to act,"Who could draft the reminder, who could approve it and what happened when it was rejected.",,
+Record freshness,Time between marking the sample invoice paid and seeing the updated answer.,,
+Setup ownership,"Who connects each tool, which access they need and who resolves a failed sync.",,
+First-year total,"Setup, subscription, required connectors and any outside fees for the same scope.",,
+Support and handover,"Support contact, response terms and the records your team can export.",,

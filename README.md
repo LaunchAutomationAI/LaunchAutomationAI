@@ -84,6 +84,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
+
 The [custom video quote brief](resources/custom-video-quote-brief.md) helps a business specify where a video will run, what files it needs and who approves each cut.
 
 The [service website buyer test](resources/service-website-buyer-test.md) shows how to check a salon booking path, a home-care inquiry and an in-salon app request using three Launch Automation examples.

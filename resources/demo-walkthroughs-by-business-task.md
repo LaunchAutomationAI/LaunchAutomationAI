@@ -27,6 +27,12 @@ Pick a task below. Open the demo, follow one sample record and check what happen
 | A dealership seeing which vehicle is still being prepared for sale | [DealerOps for dealerships](https://launchautomation.ai/ai-command-center/dealerops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Find a sample unit in inventory and check its reconditioning stage before you treat it as ready. |
 | A retailer deciding who should handle an open service issue | [RetailOps for specialty stores](https://launchautomation.ai/ai-command-center/retailops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Pick the store owner view and find the record behind an open service issue. |
 
+### How do you compare two AI command center demos?
+
+Give both vendors the same fictional task and record the evidence in the [vendor scorecard CSV](ai-command-center-vendor-scorecard.csv). Check whether you can open the source behind an answer, who can approve the next action and how long a record change takes to appear. Then compare setup ownership, first-year cost and what your team can take with it when switching tools.
+
+The [Launch Automation buying guide](https://launchautomation.ai/guides/how-to-choose-an-ai-command-center?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=command_center_vendor_scorecard#vendor-scorecard) provides the scorecard and a fictional invoice test. You can practice with the examples above and leave any unshown step for the vendor to demonstrate.
+
 ## How can I use AI in a funding business?
 
 Start with document collection and staff handoffs. Give the business owner one place to see what is missing, give staff a queue with an assigned reviewer, and have a person verify any AI-generated summary against the source documents before using it. Run the test with a fictional application. Keep document readiness and application decisions separate.
