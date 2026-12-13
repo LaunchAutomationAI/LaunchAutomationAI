@@ -88,6 +88,8 @@ Start with [two short video exercises](resources/demo-walkthroughs-by-business-t
 
 ## Free worksheets and checklists
 
+The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
+
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
 
 The [customer app test worksheet](resources/customer-app-handoff-test.csv) helps you compare two app demos from the customer and staff views. Try it with a salon request, repair approval or golf order. [See the demo exercises](resources/demo-walkthroughs-by-business-task.md#how-do-you-test-a-customer-app-before-buying).
