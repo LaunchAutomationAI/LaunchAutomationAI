@@ -9,6 +9,7 @@ Pick a task below. Open the demo, follow one sample record and check what happen
 | A guest finding trip information without calling the marina | [CastMate for charter operators](https://launchautomation.ai/experience/castmate?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open the sample guest's upcoming trip, then switch to the crew view and check the trip status. |
 | A salon guest sending a request from their chair | [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try-it) | Browse a shade and check how the front desk can see which station sent a request. |
 | A customer deciding which repair work to approve | [ProofDrive for repair shops](https://launchautomation.ai/experience/proofdrive?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#live-demo) | Find an inspection photo and compare it with the estimate and the approval choices. |
+| A golf venue deciding what staff deliver and what guests collect | [TeePilot for golf venues](https://launchautomation.ai/experience/teepilot?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try-it) | Compare the [hole order and shop pickup](#when-one-counter-handles-hole-delivery-and-pro-shop-pickup) from the guest and staff views. |
 
 ## Membership platforms
 
@@ -74,6 +75,16 @@ Use a fictional water-damage job with an inspection booked for Tuesday. The crew
 | A homeowner to see the next step without calling | [ClaimPath homeowner and project manager views](https://launchautomation.ai/experience/claimpath?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open My claims and the project manager's claims queue. Compare what the homeowner can see with the details the team uses to prepare the update. |
 
 For the handoff, write down the previous time, the proposed time, who will confirm it and when the homeowner will hear back. Say whether the new time is proposed or confirmed. The demos use separate sample records. Use the [restoration customer update template](https://launchautomation.ai/guides/restoration-customer-update-checklist) to draft the message and the [homeowner update test card](restoration-homeowner-update-test-card.md) to review what each role should see.
+
+## When one counter handles hole delivery and pro shop pickup
+
+Give the team two sample requests that arrive together. A group at hole 7 wants refreshments, and a golfer wants to collect merchandise after the round. Decide what information the counter needs to handle each request.
+
+1. Open the [hole 7 sample menu](https://launch-experience-teepilot.launchautomation.workers.dev/order?hole=7). Check how the ordering location is shown and what staff should confirm if the group moves.
+2. Open the [sample pro shop](https://launch-experience-teepilot.launchautomation.workers.dev/shop). Find an item with options and decide what the counter should match before handing it to a guest.
+3. Open the [sample staff board](https://launch-experience-teepilot.launchautomation.workers.dev/desk). Review the sample orders and write down who should handle delivery, pickup or a question the next shift inherits.
+
+Use the [golf pro shop pickup checklist](https://launchautomation.ai/guides/golf-course-pro-shop-online-ordering-pickup?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks) to test one unavailable item and one early arrival. The demo uses sample data. You can inspect the views without submitting an order.
 
 ## What can outdoor guests do between guided trips?
 
