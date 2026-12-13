@@ -33,3 +33,9 @@ This example deliberately gives no paint quantity. A plausible number based on i
 4. Record the corrected list, the staff owner and the time of the correction. Repeat the test after a catalog or store-map update.
 
 The [hardware store project planner guide](https://launchautomation.ai/guides/hardware-store-project-planner-materials-list) walks through the broader shopper test. [ProjectPath](https://launchautomation.ai/experience/projectpath) shows a sample phone and store-associate journey with fictional products and locations. A production app would need the retailer's own catalog, aisle data, update rules and staff workflow. Its public example does not prove live inventory or checkout integration.
+
+## Try a measurement handoff in ProjectPath
+
+Open the [ProjectPath live demo section](https://launchautomation.ai/experience/projectpath?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=hardware_measurement_handoff#live-demo) and follow the guided tour. Use the **Kiosk: measured, not guessed** and **Kiosk: ask an associate to check the list** examples to compare what the shopper enters with what the associate needs to confirm.
+
+Give the person testing the associate view the fictional paint example above. Ask them to identify the missing wall height, state which quantity is still provisional, and write the next step in the card. Take that requirement into the quote discussion if your team wants to try the workflow with its own store catalog.
