@@ -29,4 +29,18 @@ The next staff member can see the open question and its owner without treating t
 
 The [ABA's conflict-check guide](https://www.americanbar.org/groups/gpsolo/resources/magazine/archive/checking-conflicts-nuts-and-bolts-guide/) and [prospective-client rule commentary](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_18_duties_of_prospective_client/comment_on_rule_1_18_duties_of_prospective_client/) explain why intake and conflict review need an intentional process. Local rules and the firm's counsel control the actual policy.
 
+## Test a failed handoff before choosing software
+
+Give each vendor the same fictional inquiry, LF-014. Keep the first run in a sample workspace and ask the vendor to show the record at each step.
+
+| Test | What to ask the vendor to show | What to record |
+| --- | --- | --- |
+| The inquiry arrives twice | Submit LF-014 through a sample web form, then enter a follow-up call for the same inquiry. Ask how staff find both attempts without losing the original source or assigning two callbacks. | Original source, callback owner and how staff review a potential duplicate |
+| Review is still open | Leave the related-party name blank. Ask a staff user and a designated reviewer to open the record separately. | What each role can see, what each can change and where the pending decision appears |
+| Transfer fails after approval in the sample | Ask the vendor to simulate an unavailable destination. Restore it and retry the same transfer. | Where the failure appears, who owns the retry and how staff confirm the receiving system has one matching record |
+
+If the problem starts before staff see an inquiry, compare marketing tools first. If the problem starts while staff collect details or await review, compare intake tools. If inquiries reach the right person and work then stalls inside an active matter, compare practice-management tools. Mark any unshown step as unverified and ask whether it belongs in the quote.
+
+The [law firm software comparison guide](https://launchautomation.ai/guides/legal-marketing-automation-software?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=law_intake_vendor_test#compare-vendors) has more questions on access, exit and total cost. Use the [LegalOps role examples](https://launchautomation.ai/ai-command-center/legalops?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=law_intake_role_test#roles) to start the review discussion. Ask your vendor to show the transfer in the systems your firm uses.
+
 [Explore LegalOps](https://launchautomation.ai/ai-command-center/legalops) for a public sample of a law-firm command center with intake, conflict and engagement gates. Its demo is illustrative, with human decisions and firm-specific setup. The [legal marketing automation guide](https://launchautomation.ai/guides/legal-marketing-automation-software) discusses how intake fits with follow-up and marketing workflows. This card is useful with the firm's existing software too.
