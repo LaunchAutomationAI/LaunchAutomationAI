@@ -2,6 +2,8 @@
 
 Use this worksheet to compare how two portals handle the same member journey. Run it with a fictional member, a sample document and a staff test account. Record what you observe in the demo and what the vendor would still need to configure for launch.
 
+[Open the editable CSV worksheet](credit-education-portal-evaluation.csv) to record the outcome and screen evidence for each demo. Use one result per row: Observed, Requires setup, or Still unknown.
+
 | Step | What to look for in the member view | What to check in the staff view | Demo A evidence | Demo B evidence |
 | --- | --- | --- | --- | --- |
 | Start an education plan | The first activity says what the member can learn and where to begin. | Staff can tell which material is being offered to members. | | |
