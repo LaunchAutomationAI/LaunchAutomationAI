@@ -33,6 +33,18 @@ Launch Automation reviewed these published starting plans on December 12, 2026. 
 
 Compare three dates alongside the price: when you can review a working site, when the first payment is due, and when the approved site can launch. Ask the provider to list what it needs from you before each date. For SEO, get the launch work and ongoing work itemized so you can compare the two quotes on the same basis.
 
+## Test a booking or quote request before choosing a site
+
+Give both providers the same customer task and ask whether the quote includes connecting the booking tool or routing requests. On an approved test preview, use fictional details and a test destination that the staff member can check.
+
+| Test | What to verify |
+| --- | --- |
+| Phone inquiry | A visitor can choose a service, submit the required fields and see what happens next. The request reaches the agreed inbox or staff queue. |
+| Booking link | A visitor reaches the right calendar, sees the service and time zone, and can find the next step if no time is available. |
+| Failed step | A missing field or unavailable booking gives the visitor a clear correction and a way to contact the business. |
+
+Record each result as passed or still to be verified. If the integration waits until launch, name who will check it and what a successful test looks like. [See how Launch Automation reviews a working website preview for Boca Raton businesses](https://launchautomation.ai/web-design-boca-raton?utm_source=github&utm_medium=referral&utm_campaign=website_preview_acceptance) · [Open the website launch checklist](https://launchautomation.ai/guides/small-business-website-launch-checklist#customer-path)
+
 ## What does no setup fee mean for the first payment?
 
 A provider can charge no setup fee and still collect a monthly payment at the start. Ask when the first payment is due, what it buys and what happens if you stop. These are examples of published monthly offers checked December 12, 2026. Compare the same pages, maintenance and ownership rights before choosing.
