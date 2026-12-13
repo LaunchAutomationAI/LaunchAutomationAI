@@ -84,6 +84,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [open house follow up handoff card](resources/estateops-open-house-follow-up-handoff-card.md) helps real estate teams record each visitor request, confirm permission, assign an agent and verify the answer before replying. It links the EstateOps example.
+
 The [agency client change request decision card](resources/agency-client-change-request-decision-card.md) helps an agency compare a new request with the signed scope, record the manager's decision and give delivery one accepted handoff. It includes a fictional example and links the exact AgencyOps product and sample demo.
 
 The [tax practice document readiness handoff](resources/tax-practice-document-readiness-handoff.md) gives staff five fictional cases to test missing items, wrong-year uploads, reviewer changes and filing responses before choosing a workspace. It links the exact TaxOps example and distinguishes working demo features from planned connections.
