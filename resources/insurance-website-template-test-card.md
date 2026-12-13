@@ -17,6 +17,14 @@ Record each result as Pass, Needs confirmation, or Missing. Use fictional data o
 
 **Fictional example.** An agency finds the right quote form in two taps and confirms the mobile layout. The preview cannot show where an auto inquiry goes, so the agency marks routing Needs confirmation. Before ordering, it asks the provider to show a test inquiry arriving in the auto team's queue and identify the backup recipient.
 
+## Can I review my own insurance website before paying?
+
+Yes. [Start a free life insurance website preview](https://launchautomation.ai/websites/insurance/start?niche=Life%20Insurance%20Agent&utm_source=github&utm_medium=referral&utm_campaign=insurance_website_test_card), or choose another specialty on the preview page. You can review the personalized site before paying. Use the preview to check these details on a phone:
+
+1. Confirm your agency name, coverage specialty and contact details appear where a new visitor can find them.
+2. Open the quote or booking path. Ask who receives an inquiry, what the visitor sees after submitting and how to verify delivery in a test.
+3. Try the site as an existing policyholder looking for billing or claim support. If the site points to a carrier, check the destination. The [education portal and policy portal comparison](https://launchautomation.ai/guides/insurance-client-education-portal-vs-policy-portal) explains which tasks each can handle.
+
 ## When is a custom insurance website worth quoting?
 
 Ask for a custom quote when a feature you need goes beyond the template, such as an interactive calculator or separate educational pages for different products. Pick one feature and ask the provider to show how a visitor would use it and how you would update it after launch.
