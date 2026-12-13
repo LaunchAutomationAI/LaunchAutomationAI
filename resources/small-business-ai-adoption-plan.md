@@ -40,6 +40,8 @@ The right starting point depends on the job:
 - A [membership platform](https://launchautomation.ai/custom/membership-platform) gives members a branded place for resources, plans, events or private requests.
 - An [AI command center](https://launchautomation.ai/ai-command-center) helps staff review records, coordinate work and ask questions about the business data that the team has connected.
 
+For example, a funding team can use [FundingOps](https://launchautomation.ai/ai-command-center/fundingops) to review which applicants are waiting for a funding milestone or a bureau response, ask ATLAS to summarize the record and have a staff member approve the next step. That is a workflow example, not a promise of funding or credit results.
+
 These can work together. A website can introduce the service, an app can collect the customer's request and a command center can help the team review the resulting work. Scope the handoff between them before building.
 
 ## 6. Define a four-week measurement plan
