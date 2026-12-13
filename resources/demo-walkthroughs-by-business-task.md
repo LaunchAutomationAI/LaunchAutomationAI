@@ -32,6 +32,18 @@ Use the sample records. Mark any step the vendor does not demonstrate as unverif
 | A buyer or seller returning to a plan after an inquiry | [EstateCircle for real estate teams](https://launchautomation.ai/custom/membership-platform/estatecircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Open the sample action plan or offer workbook and see how a member can ask the team for help. |
 | An event host planning a guest count with repeat visits | [Gather Table for venues](https://launchautomation.ai/custom/membership-platform/gathertable?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#demo) | Find the guest count planner in the member home, then open the owner view to see where resources are managed. |
 
+### Can members find the first thing they joined for?
+
+Pick one task members should be able to complete in their first visit. In the live example, open the member view and find the resource, benefit or next activity. Then open the owner view to see where staff would manage that part of the experience.
+
+| Membership | Member task | Owner check |
+| --- | --- | --- |
+| [Course or cohort with LearnCircle](https://launchautomation.ai/custom/membership-platform/learncircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=member_first_task_course#demo) | Find the next cohort activity and when to return. | Open the cohort release planner and check where the relevant material is scheduled. |
+| [Creator community with CreatorCircle](https://launchautomation.ai/custom/membership-platform/creatorcircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=member_first_task_creator#demo) | Find one benefit you would return for and identify its tier. | Check how the owner would describe the benefit and choose who can access it. |
+| [Association with MemberCircle](https://launchautomation.ai/custom/membership-platform/membercircle?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=member_first_task_association#demo) | Find a benefit in the Benefits Passport and explain how to use it. | Check the renewals and dues view and find who needs attention next. |
+
+Use the sample data to write one acceptance test for your own launch. Name the member role, the first useful task, who keeps the material current and the next check date. Use the [membership cost and break-even worksheet](membership-fee-break-even-worksheet.md) once you know which workflow you need.
+
 ## AI command centers
 
 | If you want to test | Start here | What to check |
