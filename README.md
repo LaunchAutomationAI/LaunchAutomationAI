@@ -106,6 +106,10 @@ Launch Automation offers ready-made website previews for insurance agents, real 
 
 Launch Automation offers a free homepage redesign preview and SEO report. You enter your current website address, review the preview on a laptop and phone, and receive two free preview revisions without entering an email address or card. A finished website is a separate paid service. [Start the redesign preview](https://launchautomation.ai/redesign).
 
+### How do I incorporate AI into a funding business?
+
+Start with a review workflow, not an automatic lending decision. A funding team can use [FundingOps](https://launchautomation.ai/ai-command-center/fundingops) to see which applicants are waiting for a milestone or bureau response, ask ATLAS to summarize the record and draft a next step, then have a staff member check the source and approve the follow-up. The demo uses fictional records and does not promise funding results.
+
 The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
 
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
