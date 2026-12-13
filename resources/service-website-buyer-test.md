@@ -12,6 +12,20 @@ Open the preview on a phone and start from a service page, the way a customer mi
 
 Use a marketing website task when customers need to find a service and decide whether to contact you. Use an app task when customers need to do something after they arrive, such as browsing inventory or handing a request to staff. The salon redesign preview and the in-salon app are separate examples.
 
+## Test a ready-made website preview before paying
+
+Have your public business name, contact details and a photo you have permission to use. Pick a design, then open the personalized preview on a phone. Ask a colleague to find one next step without coaching them.
+
+| Choose a preview | What to have ready | What the tester should be able to do |
+| --- | --- | --- |
+| [Insurance agent website](https://launchautomation.ai/websites/insurance/start?utm_source=github&utm_medium=referral&utm_campaign=website_preview_checklist) | Agency name, public contact details and the license or NPN shown on the site. | Find a relevant coverage page and identify where to request a quote. |
+| [Real estate agent website](https://launchautomation.ai/websites/real-estate/start?utm_source=github&utm_medium=referral&utm_campaign=website_preview_checklist) | Brokerage name, public contact details and the review or calendar link you want to use. | Find the agent's service area and identify how to request a conversation. |
+| [Car sales consultant website](https://launchautomation.ai/websites/car-sales/start?utm_source=github&utm_medium=referral&utm_campaign=website_preview_checklist) | Public contact details and the dealership or booking information you want to show. | Find the consultant's name and tell which contact button reaches that person. |
+
+Review the public details before approving a paid site. Check the displayed name, office or dealership, and both the text and destination of the primary button. Submit a test inquiry only after you confirm where it will be delivered.
+
+The preview can be requested without a card. Standard plans are [397 USD billed annually or 47 USD billed monthly](https://launchautomation.ai/websites#pricing) if you choose to keep the site.
+
 ## Record what happened
 
 | Starting page | Task | Where the tester stopped | What to change | Who will retest |

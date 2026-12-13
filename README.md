@@ -90,7 +90,7 @@ The [customer app test worksheet](resources/customer-app-handoff-test.csv) helps
 
 The [custom video quote brief](resources/custom-video-quote-brief.md) helps a business specify where a video will run, what files it needs and who approves each cut.
 
-The [service website buyer test](resources/service-website-buyer-test.md) shows how to check a salon booking path, a home-care inquiry and an in-salon app request using three Launch Automation examples.
+The [service website buyer test](resources/service-website-buyer-test.md) shows how to check a salon booking path, a home-care inquiry and an in-salon app request using three Launch Automation examples. The [ready-made website preview checklist](resources/service-website-buyer-test.md#test-a-ready-made-website-preview-before-paying) covers insurance, real estate and car sales.
 
 The [boutique fitting request handoff card](resources/boutique-fitting-request-handoff-card.md) helps stylists separate a saved look from verified stock, assign the next response and protect shopper preferences. It links the exact TryOnThread app example and the boutique clienteling guide.
 
