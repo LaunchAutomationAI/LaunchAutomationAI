@@ -84,6 +84,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [custom video quote brief](resources/custom-video-quote-brief.md) helps a business specify where a video will run, what files it needs and who approves each cut.
+
 The [service website buyer test](resources/service-website-buyer-test.md) shows how to check a salon booking path, a home-care inquiry and an in-salon app request using three Launch Automation examples.
 
 The [boutique fitting request handoff card](resources/boutique-fitting-request-handoff-card.md) helps stylists separate a saved look from verified stock, assign the next response and protect shopper preferences. It links the exact TryOnThread app example and the boutique clienteling guide.
