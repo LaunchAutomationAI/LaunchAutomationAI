@@ -65,6 +65,16 @@ Use a fictional buyer who wants a three-bedroom home, has a move date in mind an
 
 The examples use separate sample records. Use the [property match review card](brokerage-property-match-review-card.md) to record what the buyer asked for, what an agent verified and who owns the next step. The demos do not include a live MLS connection.
 
+### Choose what listings your public website needs
+
+| Goal | What to preview | What to check before paying |
+| --- | --- | --- |
+| Give buyers and sellers a way to reach you | Pick a design and check your photo, inquiry form and booking link on a phone. | Ask who receives an inquiry from each path and what the visitor sees after submitting. |
+| Highlight a small set of properties | The optional featured-listing add-on supports up to five active listings you supply by hand. | Confirm who changes a price or removes a listing after it sells. Check that the property has the right photos and a clear next step. |
+| Display listings from a feed | Ask about the optional MLS connection. You provide the MLS service. | Confirm access with your MLS provider and ask which feed costs, refresh timing and updates are covered before choosing the add-on. |
+
+Launch Automation's base real estate website is 47 USD month to month or 397 USD billed yearly. The listing options are separate. Review the [five live real estate website designs](https://launchautomation.ai/websites/real-estate?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=real_estate_listing_options#showcase), then [request a free personalized preview](https://launchautomation.ai/websites/real-estate/start?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=real_estate_listing_preview) with your own details.
+
 ## When a restoration inspection has to move
 
 Use a fictional water-damage job with an inspection booked for Tuesday. The crew's route changes, and Thursday morning is a proposed replacement. Compare what the restoration team needs to decide with what the homeowner needs to hear.
