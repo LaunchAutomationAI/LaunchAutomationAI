@@ -84,6 +84,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [boutique fitting request handoff card](resources/boutique-fitting-request-handoff-card.md) helps stylists separate a saved look from verified stock, assign the next response and protect shopper preferences. It links the exact TryOnThread app example and the boutique clienteling guide.
+
 The [website redesign URL map](resources/website-redesign-url-map.md) gives owners a copyable record for preserving landing pages, moving old links to the right replacement and verifying the result after launch.
 
 The [membership fee and break-even worksheet](resources/membership-fee-break-even-worksheet.md) helps membership owners estimate how many paid renewals cover platform costs and staff time. It includes a copyable budget and a 15-versus-30-member example.
