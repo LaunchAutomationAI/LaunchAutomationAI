@@ -39,3 +39,18 @@ Start at the [FundFlow demo roles](https://launchautomation.ai/experience/fundfl
 - In the [Capital Ops document review example](https://launchautomation.ai/ai-command-center/capitalops), open the Document Review Desk and Readiness Pipeline. Look for the assigned reviewer, deadline and any item holding the file.
 
 Use the public demos to see how each view is organized. Ask the vendor to run the full replacement test in your proposed setup. Confirm how records and status changes would pass between systems, which roles can see them, and who makes the application decision.
+
+## Compare an AI review draft with your usual process
+
+Give two reviewers the same fictional files and checklist. Ask one to record missing or repeated items by hand. Ask the other to check an AI draft that identifies each issue, cites the sample record and proposes a next step. Use the same criteria for both.
+
+| Check | Manual review | AI draft with staff review |
+| --- | --- | --- |
+| Minutes to reach a reviewed handoff | | |
+| Real issues the reviewer found | | |
+| Requests the reviewer removed as unnecessary | | |
+| Wrong versions or unsupported claims the reviewer corrected | | |
+
+Try a file with one missing month, a duplicate under a different filename and a corrected upload. Hold the draft if the reviewer cannot trace a flag to the checklist or the source document. Before live use, agree on who reviews the draft and who can contact an applicant. Keep the funding decision with authorized staff.
+
+See [how a merchant interview fits into the funding workflow](https://launchautomation.ai/guides/merchant-interview-before-funding?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=funding_ai_draft_review).
