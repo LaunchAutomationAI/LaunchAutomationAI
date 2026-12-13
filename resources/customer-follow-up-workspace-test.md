@@ -33,3 +33,9 @@ Time a teammate doing the check manually and again with the assistant. Count any
 Open the [Launch OS product tour](https://launchautomation.ai/launch-os?utm_source=github&utm_medium=referral&utm_campaign=launch_os_workspace_test#tour) or go straight to the [public real estate workspace preview](https://os.launchautomation.ai/demo?industry=real_estate#industry-preview). The preview uses sample records and opens without signup.
 
 In the real estate board, select **Showing requests** and find the sample request waiting on the listing agent. Record the status and how the board shows that it needs attention. Open the extended brokerage walkthrough to explore a sample staff role and see how tasks show a person and due date. Before comparing tools, decide what the agent should be able to confirm and what needs to go back to a teammate.
+
+## Compare the cost for your whole team
+
+Launch OS lists a 197 USD monthly subscription for one business with unlimited team members. Twelve monthly payments total 2,364 USD before separate AI provider charges. Check what is included in the [published Launch OS plan](https://launchautomation.ai/launch-os?utm_source=github&utm_medium=referral&utm_campaign=launch_os_workspace_test#pricing).
+
+Use the same staff count and weekly follow-up volume for each option. Add the software subscription, any seat charges outside the base plan and the actual AI provider cost from the same test records. If you have no AI usage data yet, record that cost as unknown. List setup or training costs separately so you can compare the first year and what it costs to keep the workspace running.

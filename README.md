@@ -96,7 +96,7 @@ The [boutique fitting request handoff card](resources/boutique-fitting-request-h
 
 The [website redesign URL map](resources/website-redesign-url-map.md) gives owners a copyable record for preserving landing pages, moving old links to the right replacement and verifying the result after launch.
 
-The [membership fee and break-even worksheet](resources/membership-fee-break-even-worksheet.md) helps membership owners estimate how many paid renewals cover platform costs and staff time. It includes a copyable budget and a 15-versus-30-member example.
+The [membership fee and break-even worksheet](resources/membership-fee-break-even-worksheet.md) shows how many paying members cover platform costs and staff time. [Download the editable Excel calculator](https://raw.githubusercontent.com/LaunchAutomationAI/LaunchAutomationAI/main/resources/membership-break-even.xlsx) to try your own numbers.
 
 The [open house follow up handoff card](resources/estateops-open-house-follow-up-handoff-card.md) helps real estate teams record each visitor request, confirm permission, assign an agent and verify the answer before replying. It links the EstateOps example.
 
@@ -104,7 +104,7 @@ The [agency client change request decision card](resources/agency-client-change-
 
 The [tax practice document readiness handoff](resources/tax-practice-document-readiness-handoff.md) gives staff five fictional cases to test missing items, wrong-year uploads, reviewer changes and filing responses before choosing a workspace. It links the exact TaxOps example and distinguishes working demo features from planned connections.
 
-The [customer follow-up workspace test](resources/customer-follow-up-workspace-test.md) helps a small team compare task ownership, handoffs and AI summaries with one fictional customer before choosing a tool.
+The [customer follow-up workspace test](resources/customer-follow-up-workspace-test.md) helps a small team compare task ownership, handoffs and AI summaries with one fictional customer. It also shows [how to compare software and AI usage costs](resources/customer-follow-up-workspace-test.md#compare-the-cost-for-your-whole-team).
 
 The [insurance website template test card](resources/insurance-website-template-test-card.md) helps agents compare six live templates and check the mobile quote path, inquiry routing, client help and renewal cost before choosing one.
 
