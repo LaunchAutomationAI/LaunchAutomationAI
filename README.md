@@ -62,6 +62,8 @@ Launch Automation owns the site design and code during the subscription. You kee
 
 Each page explains a specific buyer workflow and opens a demo with sample data. We scope the production version around each customer's business.
 
+Start with [two short video exercises](resources/demo-walkthroughs-by-business-task.md#two-video-exercises-for-checking-a-handoff) to trace an AI suggestion to its source or check which repair estimate a customer approved.
+
 - [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite): guests compare polish shades and send requests from their station to the front desk.
 - [CoachCircle for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle): clients use weekly plans and private check-ins, with sharing under their control.
 - [Cast Club for charter guests](https://launchautomation.ai/custom/membership-platform/castclub): guests prepare for future trips with crew lessons, a private catch log and a moderated community.

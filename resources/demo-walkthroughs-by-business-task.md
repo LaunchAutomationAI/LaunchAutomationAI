@@ -2,6 +2,17 @@
 
 Pick a task below. Open the demo, follow one sample record and check what happens when it moves from one person to another. The demos use sample data. Start with the workflow you recognize from your own business.
 
+## Two video exercises for checking a handoff
+
+Watch one lesson, then open its live demo with sample data. Write down the source record, the decision still open and the person who should own it.
+
+| Task | Watch | Try and record |
+| --- | --- | --- |
+| Review what needs attention today | [AI Command Center daily priorities lesson](https://launchautomation.ai/watch/ai-command-center-daily-priorities?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=video_daily_priorities) | In [DealerOps](https://launchautomation.ai/ai-command-center/dealerops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=video_daily_priorities_try#try), find a buyer inquiry waiting for a reply. Open the original record. Note what they asked for, what the team can verify and who should reply. |
+| Check approval after the estimate changes | [Digital repair approval lesson](https://launchautomation.ai/watch/digital-vehicle-repair-approval?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=video_repair_approval) | In [ProofDrive](https://launchautomation.ai/experience/proofdrive?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=video_repair_approval_try#live-demo), compare the repair decision with the estimate version. If a price changes, check where the service desk would ask for a fresh approval. |
+
+Use the [vendor scorecard](ai-command-center-vendor-scorecard.csv) or [repair estimate revision worksheet](repair-estimate-revision-worksheet.md) to record the evidence and any steps you still need a vendor to demonstrate.
+
 ## Customer Experience Apps
 
 | If you want to test | Start here | What to check |
