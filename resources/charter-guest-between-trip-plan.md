@@ -29,3 +29,5 @@ The example is a workflow sketch. It does not imply that Harbor West Charters is
 5. Change a trip detail. Can the owner find and correct every affected resource?
 
 [Cast Club](https://launchautomation.ai/custom/membership-platform/castclub) shows a sample membership space for charter guests with lessons, a moderated community, a private catch log, member tools and an owner view. Its public records are fictional. Branding, content, permissions, live connections and support are defined for each production project.
+
+Use the [four-week fishing charter loyalty pilot](https://launchautomation.ai/guides/fishing-charter-loyalty-program?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=charter_loyalty_pilot) to put this plan to work. Start with one benefit that the crew can explain in one sentence. At the end, use the worksheet to see which resources guests used and what follow-up work the crew had to do.

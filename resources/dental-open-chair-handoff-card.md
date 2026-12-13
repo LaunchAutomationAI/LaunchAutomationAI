@@ -29,6 +29,8 @@ The card is an operational handoff. A dentist or authorized clinical team member
 
 A Tuesday 2:00 p.m. slot opens for 45 minutes. Front desk staff mark opening `TUE-2PM-A` and ask the scheduler to review visit fit. The scheduler finds one existing request that may fit, checks the permitted contact channel in the practice system, and assigns one team member to call. The patient declines. The card records `declined`, so the slot stays open and another team member does not mistake the attempted contact for a booking. This example contains no real patient information.
 
+If the patient has no visit on the calendar, use the [unscheduled treatment follow-up checklist](https://launchautomation.ai/guides/dental-unscheduled-treatment-follow-up-checklist?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=dental_unscheduled_handoff) to see how the office can assign the next scheduling step and track the outcome before offering an opening.
+
 ## Where DentalOps fits
 
 [DentalOps](https://launchautomation.ai/ai-command-center/dentalops) shows a dental practice command center for open chair time, approved plans and recall work. The public Pearlstone Dental demo uses fictional records. It lets staff explore how those queues and source records could be reviewed. It does not give clinical advice or approve treatment. Real scheduling and patient connections require a scoped setup and verification before use.
