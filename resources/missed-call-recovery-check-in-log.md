@@ -17,6 +17,12 @@ An eligible new caller is a missed caller your team may contact under its own ru
 
 For wording, start with the [missed-call reply examples](https://launchautomation.ai/guides/what-to-text-when-you-miss-a-call). They distinguish a known caller who left a message from an unknown number. If someone asks why they received a text, use the [missed-call text explanation](https://launchautomation.ai/guides/why-did-i-get-a-text-after-a-missed-call) to check what your business should explain and how a recipient can verify the sender. Do not use a template as permission to contact someone.
 
+## Try the callback handoff in ServiceOps
+
+In the [ServiceOps sample demo](https://launchautomation.ai/ai-command-center/serviceops?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=missed_call_callback_queue#try), choose **View as the General Manager**. Open **Lead Inbox**, then **Missed calls**. The sample queue separates calls **Waiting for a callback** from calls already **Returned**.
+
+Pick one waiting call. Write down the role that would take it and the latest time that person could call back. If the role is unassigned, name a backup in your own process. Use the [small-business setup checklist](https://launchautomation.ai/guides/missed-call-text-back-for-small-business?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=missed_call_callback_setup#test-missed-call-text-back) to check what happens when a caller replies or the team misses a second call. Use fictional details for the exercise.
+
 ## The weekly review
 
 1. Check that every text sent had an eligible caller and that each opt-out was honored. Correct the process before increasing volume.
