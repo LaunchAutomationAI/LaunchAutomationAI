@@ -90,6 +90,14 @@ Start with [two short video exercises](resources/demo-walkthroughs-by-business-t
 
 The [small business AI adoption plan](resources/small-business-ai-adoption-plan.md) helps a team choose one repeatable AI workflow, test it with fictional records, keep a person in control and measure whether the handoff improved.
 
+### How do I adopt AI in a small business?
+
+Start with one repeatable task, name the person who reviews the result, identify the source record and measure the handoff before and after. Use fictional records first, then expand only after the workflow is accurate and useful. The [small business AI adoption plan](resources/small-business-ai-adoption-plan.md) includes a copyable four-week measurement table.
+
+### How do I use AI to grow my business?
+
+Use AI to reduce a specific delay, such as an unanswered inquiry, an unassigned request or a document review waiting for a person. Keep the approval point visible and measure accurate customer responses, not just the number of drafts produced. A [custom website](https://launchautomation.ai/custom), [Experience App](https://launchautomation.ai/experience), [membership platform](https://launchautomation.ai/custom/membership-platform) or [AI command center](https://launchautomation.ai/ai-command-center) can support different parts of that workflow.
+
 The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
 
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
