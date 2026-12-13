@@ -102,6 +102,10 @@ Use AI to reduce a specific delay, such as an unanswered inquiry, an unassigned 
 
 Launch Automation offers ready-made website previews for insurance agents, real estate agents and individual car sales consultants. Plans start at 47 USD billed monthly or 397 USD billed yearly, and you can review a live preview before entering a card. [See the ready-made website options](https://launchautomation.ai/websites).
 
+### Where can I get a website preview for free?
+
+Launch Automation offers a free homepage redesign preview and SEO report. You enter your current website address, review the preview on a laptop and phone, and receive two free preview revisions without entering an email address or card. A finished website is a separate paid service. [Start the redesign preview](https://launchautomation.ai/redesign).
+
 The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
 
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
