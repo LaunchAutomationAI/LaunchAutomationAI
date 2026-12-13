@@ -1,0 +1,12 @@
+Category,Comparison item,What to enter,Vendor A answer,Vendor A evidence,Vendor B answer,Vendor B evidence,Comparison note
+Workflow,Potential duplicate inquiry,Demonstrated / needs setup / unverified,,,,,Ask the vendor to show both contact attempts and one callback owner.
+Workflow,Pending conflict review,Demonstrated / needs setup / unverified,,,,,Compare the intake and reviewer views on the same fictional record.
+Workflow,Failed transfer and retry,Demonstrated / needs setup / unverified,,,,,Record how staff confirm the receiving system has one matching record.
+Access,Required plan and billable seats,Plan and seat count,,,,,Count the users who need approval access as well as intake users.
+First-year cost,Contract term and billing frequency,Months and billing frequency,,,,,Record the term and the date the quote expires.
+First-year cost,Setup and data migration,USD for year one,,,,,Include any required integration testing.
+First-year cost,Subscription and seats,USD for year one,,,,,Use the vendor quote for the same seat count and term.
+First-year cost,Messaging and outside services,USD for year one,,,,,Check usage limits and who bills for each service.
+First-year cost,Total first-year cost,USD for year one,,,,,Leave blank if a required cost is still unknown.
+Renewal and exit,First renewal amount,USD and due date,,,,,Keep this separate from the initial contract price.
+Renewal and exit,Notice period and export charges,Days and USD,,,,,Ask which records the firm can export and what is included.

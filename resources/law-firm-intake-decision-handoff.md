@@ -47,6 +47,8 @@ The [law firm software comparison guide](https://launchautomation.ai/guides/lega
 
 Record your minimum seat count, including anyone who needs approval access. Give vendors the same fictional inquiry and ask for written pricing for the workflow they showed.
 
+[Download the comparison worksheet as a CSV](law-firm-intake-vendor-comparison.csv). Record one answer per vendor and use the evidence columns for the quote page, exact demo step or written reply. Enter zero only when the vendor confirms there is no charge. Keep unknown fees open until they are confirmed.
+
 | Quote item | Vendor A | Vendor B |
 | --- | --- | --- |
 | Required plan and number of billable users | | |
