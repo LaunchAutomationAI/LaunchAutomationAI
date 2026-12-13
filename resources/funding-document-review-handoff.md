@@ -40,6 +40,18 @@ Start at the [FundFlow demo roles](https://launchautomation.ai/experience/fundfl
 
 Use the public demos to see how each view is organized. Ask the vendor to run the full replacement test in your proposed setup. Confirm how records and status changes would pass between systems, which roles can see them, and who makes the application decision.
 
+## Can the applicant and reviewer tell when the file is ready?
+
+Check that the applicant can see what is missing, while staff can see the current document version and who reviews it next. Use a fictional file with one accepted item and one replacement still due. Then add the replacement and ask both people what they would do next. A complete document checklist means the file can move to the next review step. Funding approval is a separate decision.
+
+| Sample event | Applicant should see | Reviewer should see |
+| --- | --- | --- |
+| Monday at 10 a.m., one document is accepted | The accepted item and the one replacement still needed | The version accepted, the missing replacement and the next owner |
+| Monday at 2 p.m., the replacement arrives | Received and waiting for review | The new version, its upload time and the review task |
+| Tuesday at 9 a.m., the replacement is accepted | The completed document request and the next announced step | Who accepted the replacement, which version was used and where to hand off the file |
+
+Open [FundFlow’s applicant and staff examples](https://launchautomation.ai/experience/fundflow?utm_source=github&utm_medium=referral&utm_campaign=funding_handoff_test#demo) to compare the two views. Run the three events above with the vendor when testing your proposed setup. Record each step as visible, configurable or missing.
+
 ## Compare an AI review draft with your usual process
 
 Give two reviewers the same fictional files and checklist. Ask one to record missing or repeated items by hand. Ask the other to check an AI draft that identifies each issue, cites the sample record and proposes a next step. Use the same criteria for both.
