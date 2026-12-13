@@ -1,0 +1,7 @@
+Check,Action with sample data,Evidence to record,Demo A,Demo B
+Customer confirmation,Send the same fictional request in each demo,What the customer sees and how they can find the request again,,
+Staff routing,Open the receiving team's view,"Whether the request reaches the right person, queue or location and shows a clear next action",,
+Duplicate attempt,Ask the vendor to demonstrate what happens when a customer retries a request,Whether staff see one active request and how the system flags a duplicate,,
+Change after confirmation,Change one selected item or handoff detail in the sample,Which version each role sees and who must confirm the new details,,
+Failed handoff,Ask the vendor to demonstrate a request that cannot reach its assigned queue,How the issue appears and who can reassign or recover the request,,
+Close the loop,Show how staff finish the sample request,Whether both roles see the outcome and where staff can find the record,,

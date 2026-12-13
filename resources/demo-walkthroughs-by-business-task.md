@@ -11,6 +11,18 @@ Pick a task below. Open the demo, follow one sample record and check what happen
 | A customer deciding which repair work to approve | [ProofDrive for repair shops](https://launchautomation.ai/experience/proofdrive?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#live-demo) | Find an inspection photo and compare it with the estimate and the approval choices. |
 | A golf venue deciding what staff deliver and what guests collect | [TeePilot for golf venues](https://launchautomation.ai/experience/teepilot?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try-it) | Compare the [hole order and shop pickup](#when-one-counter-handles-hole-delivery-and-pro-shop-pickup) from the guest and staff views. |
 
+### How do you test a customer app before buying?
+
+Pick one request your customers make often. Give two vendors the same fictional request and compare what the customer sees with what the staff member who owns it sees. Record the evidence in the [customer app test worksheet](customer-app-handoff-test.csv).
+
+| Sample request | What to check |
+| --- | --- |
+| A salon guest changes their selected shade | In [PolishSuite](https://launchautomation.ai/experience/polishsuite?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=app_handoff_polishsuite#try-it), find the station and shade in the guest and staff views. Ask how staff would spot a change before setting up. |
+| A repair shop revises an estimate after an approval | In [ProofDrive](https://launchautomation.ai/experience/proofdrive?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=app_handoff_proofdrive#live-demo), compare the inspection evidence with the exact estimate revision. Ask what the shop would see if the customer approved the old version. |
+| A golfer chooses pickup instead of delivery | In [TeePilot](https://launchautomation.ai/experience/teepilot?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=app_handoff_teepilot#try-it), compare the pickup and delivery paths. Ask who sees the change and what confirms the new handoff. |
+
+Use the sample records. Mark any step the vendor does not demonstrate as unverified, and ask who owns it when the app goes live. [Read the full guide to testing a customer web app](https://launchautomation.ai/guides/when-your-business-needs-a-custom-web-app?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=app_handoff_worksheet#app-test-faq).
+
 ## Membership platforms
 
 | If you want to test | Start here | What to check |
