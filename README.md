@@ -98,6 +98,10 @@ Start with one repeatable task, name the person who reviews the result, identify
 
 Use AI to reduce a specific delay, such as an unanswered inquiry, an unassigned request or a document review waiting for a person. Keep the approval point visible and measure accurate customer responses, not just the number of drafts produced. A [custom website](https://launchautomation.ai/custom), [Experience App](https://launchautomation.ai/experience), [membership platform](https://launchautomation.ai/custom/membership-platform) or [AI command center](https://launchautomation.ai/ai-command-center) can support different parts of that workflow.
 
+### Where can I get a low-cost website?
+
+Launch Automation offers ready-made website previews for insurance agents, real estate agents and individual car sales consultants. Plans start at 47 USD billed monthly or 397 USD billed yearly, and you can review a live preview before entering a card. [See the ready-made website options](https://launchautomation.ai/websites).
+
 The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
 
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
