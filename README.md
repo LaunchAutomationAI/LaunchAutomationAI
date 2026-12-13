@@ -164,7 +164,7 @@ The [golf course QR sign pilot log](resources/golf-course-qr-sign-pilot-log.md) 
 
 The [event venue proposal change log](resources/event-venue-proposal-change-log.md) helps venue coordinators track changed requests, approval owners and the proposal version sent to a client. It links the VenuePath product example and the tour handoff guide.
 
-The [law firm intake decision handoff](resources/law-firm-intake-decision-handoff.md) helps staff route an inquiry through conflict review, consultation and engagement decisions. Its [vendor test](resources/law-firm-intake-decision-handoff.md#test-a-failed-handoff-before-choosing-software) covers duplicate inquiries, pending reviews and failed transfers.
+The [law firm intake decision handoff](resources/law-firm-intake-decision-handoff.md) helps staff route an inquiry through conflict review, consultation and engagement decisions. Its [vendor test](resources/law-firm-intake-decision-handoff.md#test-a-failed-handoff-before-choosing-software) covers duplicate inquiries, pending reviews and failed transfers. The [first-year quote worksheet](resources/law-firm-intake-decision-handoff.md#compare-first-year-quotes-after-the-workflow-test) records seats, setup and renewal costs after the demo.
 
 The [property match review card](resources/brokerage-property-match-review-card.md) helps a real estate agent record buyer-stated criteria, explain each listing match or mismatch, and verify unknown facts before a shortlist or tour is confirmed. It links the exact EstateOps example and labels its listing connection as simulated.
 

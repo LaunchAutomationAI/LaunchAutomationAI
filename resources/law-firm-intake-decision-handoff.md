@@ -43,4 +43,21 @@ If the problem starts before staff see an inquiry, compare marketing tools first
 
 The [law firm software comparison guide](https://launchautomation.ai/guides/legal-marketing-automation-software?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=law_intake_vendor_test#compare-vendors) has more questions on access, exit and total cost. Use the [LegalOps role examples](https://launchautomation.ai/ai-command-center/legalops?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=law_intake_role_test#roles) to start the review discussion. Ask your vendor to show the transfer in the systems your firm uses.
 
+## Compare first-year quotes after the workflow test
+
+Record your minimum seat count, including anyone who needs approval access. Give vendors the same fictional inquiry and ask for written pricing for the workflow they showed.
+
+| Quote item | Vendor A | Vendor B |
+| --- | --- | --- |
+| Required plan and number of billable users | | |
+| Setup, data migration and integration testing | | |
+| Seat or subscription charges for the first 12 months | | |
+| Messaging, storage and third-party services for 12 months | | |
+| Total due in year one and first renewal amount | | |
+| Export costs and notice period | | |
+
+As a worked example, [MyCase Pro pricing](https://www.mycase.com/pricing/) lists intake forms and legal CRM at 120 USD per user on monthly billing or 100 USD per user per month billed annually. For three paid seats that is 4,320 USD across 12 monthly payments or 3,600 USD billed annually, before taxes or extras. [Clio's pricing page](https://www.clio.com/pricing/) lists Grow in Elite and as an add-on for Core and Signature. [Lawmatics](https://www.lawmatics.com/pricing) gives custom quotes. For each written offer, check whether it covers the review and transfer steps above.
+
+Use the [live LegalOps demo with fictional records](https://launchautomation.ai/ai-command-center/legalops?utm_source=github&utm_medium=referral&utm_campaign=law_intake_quote_worksheet#try) to open an inquiry with a pending review before asking Launch Automation what the proposed scope includes.
+
 [Explore LegalOps](https://launchautomation.ai/ai-command-center/legalops) for a public sample of a law-firm command center with intake, conflict and engagement gates. Its demo is illustrative, with human decisions and firm-specific setup. The [legal marketing automation guide](https://launchautomation.ai/guides/legal-marketing-automation-software) discusses how intake fits with follow-up and marketing workflows. This card is useful with the firm's existing software too.
