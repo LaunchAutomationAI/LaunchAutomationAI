@@ -11,6 +11,8 @@ Compare offers for the same site. Give each provider the same list of pages, for
 | Months 13 to 24 | | | What does each service renew at? Is the amount fixed in the quote? |
 | Cancellation and transfer | | | Who owns the domain, supplied content and site build? What can I export, transfer or buy outright? Is there a fee? |
 
+[Open the spreadsheet-ready quote worksheet](website-quote-comparison.csv). Fill in Quote A and Quote B with the amounts from your providers. The two example columns use the fictional quotes below. Copy the costs into the [free website cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=website_quote_csv) for a side-by-side estimate. Keep payment timing, minimum commitment and ownership in the worksheet.
+
 ## Compare the same two numbers
 
 **First-year cost** = one-time charges + all subscription payments due in the first 12 months + required third-party charges due in that period.

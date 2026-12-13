@@ -1,0 +1,17 @@
+Field,Quote A,Quote B,Example A,Example B,What to enter
+Quoted currency,,,USD,USD,Use the same currency for both quotes.
+Required setup and build fees,,,600,0,Add one-time charges required to launch.
+Monthly charges in year one,,,45,90,"If the rate changes within the year, put the monthly schedule in the notes."
+Annual charges in year one,,,20,0,Include a domain or other annual service if required.
+Monthly renewal charges,,,45,90,Enter the monthly rate from month 13.
+Annual renewal charges,,,20,20,Include required annual charges beginning in year two.
+Total first-year cost,,,1160,1080,"Add setup, recurring and required third-party charges in the first 12 months."
+Total second-year cost,,,560,1100,Add scheduled charges in months 13 through 24.
+Total third-year cost,,,560,1100,Use the third-year schedule if it differs from year two.
+Three-year total,,,2280,3280,"Add the first, second and third years."
+Amount due at signup,,,,,"Record the exact first bill, even if setup is zero."
+First payment date or milestone,,,,,"Record whether the payment is due before work, at preview approval or on another date."
+Minimum commitment and cancellation notice,,,,,"Record the initial term, renewal terms and notice period."
+"Domain, content and site ownership",,,,,Record what you own and what you can transfer or purchase if you leave.
+Included search work and edits,,,,,"Record the initial SEO work, ongoing work and the limits on revisions."
+Notes and quote date,,,,,"Record tax, optional extras and any midyear price changes."
