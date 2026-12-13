@@ -44,3 +44,5 @@ This sample is invented to test the handoff. It is not a client result.
 | Client update | The account owner explains what is included now and what needs separate approval. |
 
 The [AgencyOps product page](https://launchautomation.ai/ai-command-center/agencyops) shows how Scope Guardian checks a client request against the agreement and plan, then keeps a manager in the decision. Its [live demo](https://launch-agencyops.launchautomation.workers.dev/demo) uses sample records. Production workflows, connections and prices are agreed for each agency before build.
+
+At the first delivery handoff, record the signed scope, client approver, access test and first milestone. That record gives the manager a source for later changes. [Agency sales-to-delivery handoff checklist](https://launchautomation.ai/guides/agency-sales-to-delivery-handoff-checklist?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=agency_change_card)

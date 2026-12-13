@@ -45,6 +45,12 @@ Start with document collection and staff handoffs. Give the business owner one p
 
 Try one missing or wrong-period document. Write down what the owner should see, who should review the replacement and how a second reviewer can verify the original source. These are separate demos. Use the [funding document review handoff card](funding-document-review-handoff.md) to test how those steps would connect in your planned setup.
 
+For mortgage teams transferring a file between staff, record whether each item has been received, who must review it and who owns the next borrower update. [Mortgage loan file handoff checklist](https://launchautomation.ai/guides/mortgage-loan-file-handoff-checklist?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=demo_walkthrough_mortgage)
+
+## Keeping a rental owner up to date during turnover
+
+Start with the confirmed handoff date and the last verified condition report. Identify which work is approved, who owns the next decision and whether the property is ready to list. Give the owner one next step and a date for the next update. [Rental owner turnover planning worksheet](https://launchautomation.ai/guides/rental-owner-turnover-planning-worksheet?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=demo_walkthrough_rental)
+
 ## Pet care before the first visit
 
 Use a fictional first-day daycare booking. The family needs to know what to bring, and the care team needs to know whether the pet can be checked in. Give each role the same scenario and decide what each needs to see. The demos use separate sample records.
