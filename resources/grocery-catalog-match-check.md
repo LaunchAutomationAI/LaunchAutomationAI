@@ -40,3 +40,5 @@ Count corrected matches and help requests during the test. A higher basket size 
 The [GatherCart sample app](https://launchautomation.ai/experience/gathercart) shows a recipe or party plan becoming a store list, with shopper, help desk and manager views. It uses a fictional store and sample data. Its public demo does not prove a live catalog connection, shelf stock, checkout pricing or a completed integration at your store. Those inputs, update times and staff responsibilities need to be agreed and tested for a production build.
 
 For the shopper-side journey, use the [recipe-to-shopping-list guide](https://launchautomation.ai/guides/recipe-to-shopping-list-grocery-store). This worksheet focuses on the store team's product-match and aisle checks before that journey is used with real customers.
+
+Use the [short GatherCart demo exercise](demo-walkthroughs-by-business-task.md#when-a-recipe-has-to-match-the-shelf) to try the same review with a fictional shopper and a moved product before testing a live store.

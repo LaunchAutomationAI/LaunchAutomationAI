@@ -10,6 +10,7 @@ Pick a task below. Open the demo, follow one sample record and check what happen
 | A salon guest sending a request from their chair | [PolishSuite for nail salons](https://launchautomation.ai/experience/polishsuite?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try-it) | Browse a shade and check how the front desk can see which station sent a request. |
 | A customer deciding which repair work to approve | [ProofDrive for repair shops](https://launchautomation.ai/experience/proofdrive?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#live-demo) | Find an inspection photo and compare it with the estimate and the approval choices. |
 | A golf venue deciding what staff deliver and what guests collect | [TeePilot for golf venues](https://launchautomation.ai/experience/teepilot?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try-it) | Compare the [hole order and shop pickup](#when-one-counter-handles-hole-delivery-and-pro-shop-pickup) from the guest and staff views. |
+| A grocery shopper making a meal plan they can use in the store | [GatherCart for grocers](https://launchautomation.ai/experience/gathercart?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=grocery_aisle_test#live-demo) | Compare the [shopping list and store team views](#when-a-recipe-has-to-match-the-shelf) for one product. |
 
 ### How do you test a customer app before buying?
 
@@ -119,6 +120,14 @@ Give the team two sample requests that arrive together. A group at hole 7 wants 
 3. Open the [sample staff board](https://launch-experience-teepilot.launchautomation.workers.dev/desk). Review the sample orders and write down who should handle delivery, pickup or a question the next shift inherits.
 
 Use the [golf pro shop pickup checklist](https://launchautomation.ai/guides/golf-course-pro-shop-online-ordering-pickup?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks) to test one unavailable item and one early arrival. The demo uses sample data. You can inspect the views without submitting an order.
+
+## When a recipe has to match the shelf
+
+Open the [GatherCart demo section](https://launchautomation.ai/experience/gathercart?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=grocery_aisle_test#live-demo), then choose the guided tour. Start with **A craving becomes a shopping list**. Pick one sample ingredient and write down the suggested product, pack size and aisle or department you can see.
+
+Switch to the Help desk or Store manager view. Give a colleague this fictional problem: the item is listed in aisle 4, but staff moved it to aisle 6. Have them identify what they can inspect in the sample and who would own the correction in a real store. Record the source and next check in the [catalog match worksheet](grocery-catalog-match-check.md#copyable-match-and-aisle-check).
+
+The demo uses sample store data. For a production pilot, run the same check against one store's actual catalog and aisle map and confirm who keeps each up to date.
 
 ## What can outdoor guests do between guided trips?
 
