@@ -34,3 +34,15 @@ This is a process example, not a measured dealership result. [NADA's digital pre
 Start one test from an exact vehicle listing, one from a general inventory search and one from a sold vehicle. Compare what the buyer sees with the sales desk record. The vehicle, source, question, preferred channel and appointment state should match. Count inquiry, offered time, confirmed visit, recorded visit and recorded sale as separate stages, with a denominator for each rate.
 
 [DealFlow](https://launchautomation.ai/experience/dealflow) is Launch Automation's dealership visit booking app example. Its fictional demo shows an exact truck listing or make, model and trim search, optional buyer context, sample visit times or a callback request, sold-stock alternatives and a Sales Desk brief. Production inventory, locations, messaging, scheduling and permissions require a scoped build and verification with the dealership's systems. The card is also useful with an existing lead system.
+
+## Check the handoff from the manager and salesperson views
+
+Use fictional records for this test. A tool that accepts a customer inquiry still needs to show the salesperson who acts on it, and the manager who checks that someone acted.
+
+| Check | Manager view | Sales consultant view |
+| --- | --- | --- |
+| First response | Find the lead owner and how long the inquiry has been waiting. | Open one lead assigned to this seat. Find the buyer’s question and the next action. |
+| Access | Compare two consultants’ queues and identify one item that needs reassignment. | Check which leads and deals are visible. Confirm another consultant’s records stay out of this view. |
+| Vehicle aging | Compare days in stock for two sample vehicles. Pick one to verify in the inventory system. | Check the exact stock number from the buyer’s inquiry before offering a time to visit. |
+
+Use the [DealerOps sample workspace](https://launchautomation.ai/ai-command-center/dealerops?utm_source=github&utm_medium=referral&utm_campaign=dealership_handoff_card#try) to try the manager and consultant views. Record which fields you can find in each view and which checks need a production CRM or dealer management system connection. Ask the vendor to test that connection separately.
