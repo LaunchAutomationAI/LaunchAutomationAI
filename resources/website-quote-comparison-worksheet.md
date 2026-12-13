@@ -52,12 +52,14 @@ A provider can charge no setup fee and still collect a monthly payment at the st
 | Published offer | Monthly starting price | First 12 months at that rate | What to verify before paying |
 | --- | ---: | ---: | --- |
 | [Launch Automation ready-made website](https://launchautomation.ai/websites) | 47 USD | 564 USD | For insurance, real estate and individual car sales. Review a personalized preview before payment. Monthly cancellation requires 30 days of written notice. |
+| [47 Dollar Website Starter](https://47dollarwebsite.com/plans) | 47 USD | 614 USD | The provider lists a 50 USD setup fee plus the first month at checkout, totaling 97 USD due initially. Ask how post-launch changes are priced. |
 | [Sitewell Basic](https://sitewellco.com/pricing) | 59 USD | 708 USD | Up to five pages and one hour of edits per month. Ask when the first subscription payment is collected and what a site-file buyout costs. |
 | [Launch Automation Custom Website](https://launchautomation.ai/custom#pricing) | 97 USD | 1,164 USD | Review a working preview before approving a paid plan. The monthly plan has a three-month minimum, totaling 291 USD at the starting price. |
+| [Profit & Process Website plan](https://profitandprocess.com/websites) | 97 USD | 1,164 USD | The provider lists a free preview, cancellation at month end, and a buyout priced at 12 monthly payments minus what you have already paid. Ask what files are included in the transfer. |
 | [WithWings Launch](https://www.withwings.dev/pay-monthly/) | 129 USD | 1,548 USD | The provider lists 3 to 5 pages and one update per month at its international USD price. It says the first month is paid before work starts. Ask about the minimum term. |
 | [Azurv Website Plan](https://azurv.com/) | 149 USD | 1,788 USD | The provider lists a preview before payment, routine updates and monthly cancellation. Ask how domain registration transfers if you leave. |
 
-Totals assume 12 payments at the shown rate and exclude taxes and optional additions. Enter the quoted setup fee and any change at renewal in the [website cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=first_website_payment_worksheet). If paying before you can review the work is a concern, use the [first-payment checklist](https://launchautomation.ai/guides/website-with-no-upfront-cost#answer) to compare the written terms.
+Totals include 12 payments at the shown rate plus any listed setup fee. Taxes and optional additions are separate. Enter the quoted setup fee and any change at renewal in the [website cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=first_website_payment_worksheet). Use the [first-payment checklist](https://launchautomation.ai/guides/website-with-no-upfront-cost#answer) to compare when the first bill is due and what you can review beforehand.
 
 ## Try a sample comparison
 
