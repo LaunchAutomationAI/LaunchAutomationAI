@@ -16,6 +16,18 @@ Mark each step Pass, Needs confirmation or Missing. A reminder or summary is use
 
 You can explore the [Launch OS product tour](https://launchautomation.ai/launch-os#tour) to see the workspace and industry views. If the workflow fits, [check the current plan](https://launchautomation.ai/launch-os#pricing) before signing up.
 
+## Test your first AI workflow on three fictional records
+
+Ask the assistant to list the next action, owner, due date and source for each record. Use three cases a teammate can check by hand:
+
+| Fictional record | What a correct answer should show |
+| --- | --- |
+| A proposal review is assigned to Elena and due Thursday. | Elena owns the review. The answer identifies the note that confirms Thursday. |
+| A request says to follow up next week without naming an owner. | The owner is missing and the due date still needs confirmation. |
+| An older note says Friday and a newer approved note moves the review to Monday. | The answer cites the newer note, uses Monday and makes the change visible to the reviewer. |
+
+Time a teammate doing the check manually and again with the assistant. Count any wrong owners, unsupported dates and missing source links. Use the results to decide whether the workflow is ready for a small trial. [Explore Launch Automation's AI coaching](https://launchautomation.ai/ai?utm_source=github&utm_medium=referral&utm_campaign=first_ai_workflow_test#faq) if you want to run the test with your own tools.
+
 ## Try the showing-request example
 
 Open the [Launch OS product tour](https://launchautomation.ai/launch-os?utm_source=github&utm_medium=referral&utm_campaign=launch_os_workspace_test#tour) or go straight to the [public real estate workspace preview](https://os.launchautomation.ai/demo?industry=real_estate#industry-preview). The preview uses sample records and opens without signup.
