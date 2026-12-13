@@ -88,6 +88,8 @@ Start with [two short video exercises](resources/demo-walkthroughs-by-business-t
 
 ## Free worksheets and checklists
 
+The [small business AI adoption plan](resources/small-business-ai-adoption-plan.md) helps a team choose one repeatable AI workflow, test it with fictional records, keep a person in control and measure whether the handoff improved.
+
 The [credit education portal evaluation worksheet](resources/credit-education-portal-evaluation.md) helps providers compare how two portals handle the same education, document-sharing and service inquiry steps.
 
 The [AI command center vendor scorecard](resources/ai-command-center-vendor-scorecard.csv) compares two demos side by side. See [how to use it](resources/demo-walkthroughs-by-business-task.md#how-do-you-compare-two-ai-command-center-demos).
