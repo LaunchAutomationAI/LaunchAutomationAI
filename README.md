@@ -84,6 +84,8 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 
 ## Free worksheets and checklists
 
+The [website redesign URL map](resources/website-redesign-url-map.md) gives owners a copyable record for preserving landing pages, moving old links to the right replacement and verifying the result after launch.
+
 The [membership fee and break-even worksheet](resources/membership-fee-break-even-worksheet.md) helps membership owners estimate how many paid renewals cover platform costs and staff time. It includes a copyable budget and a 15-versus-30-member example.
 
 The [open house follow up handoff card](resources/estateops-open-house-follow-up-handoff-card.md) helps real estate teams record each visitor request, confirm permission, assign an agent and verify the answer before replying. It links the EstateOps example.
