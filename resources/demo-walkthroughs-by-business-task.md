@@ -52,6 +52,23 @@ Use the sample data to write one acceptance test for your own launch. Name the m
 | A dealership seeing which vehicle is still being prepared for sale | [DealerOps for dealerships](https://launchautomation.ai/ai-command-center/dealerops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Find a sample unit in inventory and check its reconditioning stage before you treat it as ready. |
 | A retailer deciding who should handle an open service issue | [RetailOps for specialty stores](https://launchautomation.ai/ai-command-center/retailops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks#try) | Pick the store owner view and find the record behind an open service issue. |
 
+### Keep a proposed change out of the approved budget
+
+Give your team a fictional remodel with a 180,000 USD signed scope. The client asks to add a built-in bench and shelving. The estimator proposes 7,250 USD and two additional working days. The client has asked to see the price and has yet to approve the change.
+
+1. Open the [BuildOps tools](https://launchautomation.ai/ai-command-center/buildops?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=buildops_change_order#tools) and choose **Change Order Gate**. Open a sample change and look for its revision, price and proposed schedule impact. Find where the team checks who approved that revision and where the approval came from.
+2. Open **Margin Drift Desk**. Compare approved budget, committed costs and recorded actual costs for a sample code. In your fictional test, approved contract revenue stays at 180,000 USD while the 7,250 USD is pending. Ask whether someone viewing the budget can see the possible impact without treating it as approved.
+3. Rehearse sending the decision to the field lead. Write down the exact revision the client accepted, the updated schedule and the first task the crew is authorized to start. In this example, the revised contract total would be 187,250 USD if the full change is approved. Confirm that any working-day change has a reviewed schedule before releasing work.
+
+| Copy into your test | What to record |
+| --- | --- |
+| Signed baseline | Scope version, approved contract amount and current schedule reference |
+| Proposed change | Change number, revision, cost estimate, schedule impact and decision owner |
+| Client decision | Accepted revision, decision date and approval record |
+| Field handoff | Authorized work, crew owner and revised start or finish date |
+
+Use the demo records to see which fields and handoffs are visible. Use your own fictional examples to fill any gaps during a vendor review.
+
 ### How do you compare two AI command center demos?
 
 Give both vendors the same fictional task and record the evidence in the [vendor scorecard CSV](ai-command-center-vendor-scorecard.csv). Check whether you can open the source behind an answer, who can approve the next action and how long a record change takes to appear. Then compare setup ownership, first-year cost and what your team can take with it when switching tools.

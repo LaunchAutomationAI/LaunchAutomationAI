@@ -66,7 +66,7 @@ Each page explains a specific buyer workflow and opens a demo with sample data. 
 - [CoachCircle for coaches](https://launchautomation.ai/custom/membership-platform/coachcircle): clients use weekly plans and private check-ins, with sharing under their control.
 - [Cast Club for charter guests](https://launchautomation.ai/custom/membership-platform/castclub): guests prepare for future trips with crew lessons, a private catch log and a moderated community.
 - [PawPass for pet care](https://launchautomation.ai/experience/pawpass): families book daycare, boarding or grooming while staff track arrivals and room capacity.
-- [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people.
+- [BuildOps for builders](https://launchautomation.ai/ai-command-center/buildops): teams track project scope and change orders, with AI suggestions reviewed by people. Use the [construction change-order test](resources/demo-walkthroughs-by-business-task.md#keep-a-proposed-change-out-of-the-approved-budget) to check what the estimator, budget reviewer and field lead can see.
 - [AgencyOps for digital agencies](https://launchautomation.ai/ai-command-center/agencyops): teams review client scope, accept delivery handoffs and check launches against the agreed work.
 - [TaxOps for tax and bookkeeping practices](https://launchautomation.ai/ai-command-center/taxops): teams track client documents, review and filing stages without preparing or filing returns in the workspace.
 - [DealerOps for car dealerships](https://launchautomation.ai/ai-command-center/dealerops): teams see leads, deals, inventory and vehicle reconditioning in one sample command center.
