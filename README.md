@@ -164,7 +164,7 @@ The [charter guest between-trip plan](resources/charter-guest-between-trip-plan.
 
 The [golf course QR sign pilot log](resources/golf-course-qr-sign-pilot-log.md) helps a course team test each sign, menu window and staff handoff before putting QR ordering signs around a venue. It links the TeePilot product example and includes a fictional pilot record.
 
-The [event venue proposal change log](resources/event-venue-proposal-change-log.md) helps venue coordinators track changed requests, approval owners and the proposal version sent to a client. It links the VenuePath product example and the tour handoff guide.
+The [event venue proposal change log](resources/event-venue-proposal-change-log.md) helps venue coordinators track changed requests, approval owners and the proposal version sent to a client. It also shows how to [carry an approved change into the event-day run sheet](resources/event-venue-proposal-change-log.md#carry-an-approved-change-into-the-event-day-run-sheet) using a sample Event Ops workflow.
 
 The [law firm intake decision handoff](resources/law-firm-intake-decision-handoff.md) helps staff route an inquiry through conflict review, consultation and engagement decisions. Its [vendor test](resources/law-firm-intake-decision-handoff.md#test-a-failed-handoff-before-choosing-software) covers duplicate inquiries, pending reviews and failed transfers. The [first-year quote worksheet](resources/law-firm-intake-decision-handoff.md#compare-first-year-quotes-after-the-workflow-test) records seats, setup and renewal costs after the demo.
 
