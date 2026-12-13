@@ -21,6 +21,17 @@ Keep measurements and private notes in the store's approved customer system. Giv
 
 A shopper saves a navy jacket and says they prefer a relaxed fit. The online catalog shows the requested size, but the store has not checked the rack. The stylist records the catalog source and marks stock **unverified**. A team member checks the exact size in store, then the stylist replies through the shopper's chosen channel. If that size is unavailable, the team asks before proposing another color or fit. The card stays open until the response is recorded.
 
+## Test the fitting handoff in the live demo
+
+Watch the [boutique fitting walkthrough](https://launchautomation.ai/guides/boutique-clienteling-fit-preferences?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=boutique_fitting_lesson#guide-video-boutique-clienteling-fit-preferences). Then use the fictional records in [TryOnThread](https://launchautomation.ai/experience/tryonthread?utm_source=github&utm_medium=referral&utm_campaign=live_demo_tasks&utm_content=boutique_fitting_walkthrough#demo) to compare what the shopper shares with what a second stylist can use.
+
+| Demo view | What to look for | What to put on the card |
+| --- | --- | --- |
+| [Your fit](https://launch-experience-tryonthread.launchautomation.workers.dev/demo?to=%2Ffit-profile), choose Customer | Review the saved measurements under Alex Rivera's sample profile. | Note which fit detail the customer already provided and which preference staff would still need to ask about. |
+| [Fit requests](https://launch-experience-tryonthread.launchautomation.workers.dev/demo?to=%2Fstaff%2Ffit-requests), choose Stylist | Review an existing request as Theo Alvarez. Check where the stylist sees the measurements and can add a sizing note. | Record the next question the stylist would ask and who should check the exact item's availability. |
+
+Use the demo to decide whether a second stylist could pick up the fitting without asking the shopper to repeat details. Keep stock unverified until someone checks the item and size at the right location.
+
 ## Three checks before closing
 
 1. Can the next stylist identify the exact look and the last verified stock source?
