@@ -63,6 +63,21 @@ A provider can charge no setup fee and still collect a monthly payment at the st
 
 Totals include 12 payments at the shown rate plus any listed setup fee. Taxes and optional additions are separate. Enter the quoted setup fee and any change at renewal in the [website cost calculator](https://launchautomation.ai/website-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=first_website_payment_worksheet). Use the [first-payment checklist](https://launchautomation.ai/guides/website-with-no-upfront-cost#answer) to compare when the first bill is due and what you can review beforehand.
 
+## What can you take if you leave your website plan?
+
+Ask both providers to list the items that transfer, who handles each step, and the cost if you leave after 12 months. Keep the exit estimate alongside the renewal estimate so you can compare both choices.
+
+| Item | What to get in writing |
+| --- | --- |
+| Domain and business email | Who controls the registrar and DNS? Who can move the domain, and how will the transfer keep email working? |
+| Content and files | Which text, images and videos can you take? Ask which third-party licenses would need replacing and whether you receive editable files. |
+| Design, code and hosting | Does the plan transfer the build, or is there a separate buyout? Ask for the quoted transfer price, included files, and what hosting would cost afterward. |
+| Forms, bookings and search | Who moves the forms and connected tools, verifies inquiries still arrive, and sets redirects for any addresses that change? |
+
+For example, suppose you paid 1,160 USD in year one and the provider quotes 560 USD to renew. Staying costs 1,720 USD over two years. If you can buy the build for 350 USD and the new host, domain renewal and migration together cost 240 USD, moving costs 1,750 USD over the same period. The 30 USD difference is only an example. Replace the fictional amounts with written quotes, and include any overlap between the old and new hosting bills.
+
+On Launch Automation's hosted website plans, we own the design and code. You keep the domain you purchased and the materials you supplied. You can ask for a buyout while your account is active and current. The written quote lists what transfers and any hosting terms. [Review the website plan FAQs](https://launchautomation.ai/websites#faq) and [compare what your quotes charge at signup and renewal](https://launchautomation.ai/guides/how-much-should-a-small-business-website-cost?utm_source=github&utm_medium=referral&utm_campaign=website_ownership_worksheet#cost-calculator).
+
 ## Try a sample comparison
 
 These are fictional quotes. Quote A has 600 USD in setup, 45 USD each month, and a 20 USD annual domain charge. It totals 1,160 USD in year one and 560 USD in year two if prices stay the same. Quote B has no setup charge, 90 USD each month, and includes the domain for year one. If the domain renews at 20 USD, Quote B totals 1,080 USD in year one and 1,100 USD in year two. Over three years, Quote A totals 2,280 USD and Quote B totals 3,280 USD if the second-year costs repeat. Quote B costs less in year one, and Quote A costs 1,000 USD less over three years.
