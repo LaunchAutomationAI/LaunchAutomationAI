@@ -2,6 +2,8 @@
 
 Use this worksheet before choosing a membership platform or setting a monthly fee. Count memberships that actually paid in the month. Free trials, canceled accounts and failed renewals do not cover that month's bill.
 
+[Download the editable Excel calculator](https://raw.githubusercontent.com/LaunchAutomationAI/LaunchAutomationAI/main/resources/membership-break-even.xlsx) to estimate your monthly break-even member count and surplus or shortfall. Replace the six example inputs with your own figures.
+
 ## Enter your numbers
 
 | Input | Your estimate |
