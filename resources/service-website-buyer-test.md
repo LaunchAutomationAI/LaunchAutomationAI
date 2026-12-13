@@ -12,6 +12,19 @@ Open the preview on a phone and start from a service page, the way a customer mi
 
 Use a marketing website task when customers need to find a service and decide whether to contact you. Use an app task when customers need to do something after they arrive, such as browsing inventory or handing a request to staff. The salon redesign preview and the in-salon app are separate examples.
 
+## Review a free homepage redesign before ordering
+
+Launch Automation's [free homepage redesign and SEO report](https://launchautomation.ai/redesign?utm_source=github&utm_medium=referral&utm_campaign=public_resources&utm_content=redesign_buyer_test) shows a design concept on a phone and laptop. Enter your public website address to view it. The preview includes two free revisions, and the report checks a sample of public pages for titles, headings, descriptions, structured data and secure connections.
+
+1. Compare the original and preview on a phone. Ask someone to name the service, say who it is for and point to the first button they would use. Write their answer down before explaining the design.
+2. Turn one SEO finding into a specific request. For example, if three service pages have the same title, record each address and the service that should appear in its unique title. Use Search Console separately to measure clicks and impressions.
+3. Put one change and one launch check in your brief. For example, request “Book a pedicure” as the main button and verify on the finished site that it opens the correct booking page. Record where the inquiry should arrive and who checks it.
+
+| Page or feature | What the buyer observed | Change to request | What to verify on the finished site |
+| --- | --- | --- | --- |
+| Homepage on a phone | The tester found the service but could not tell how to book. | Give the main button a service-specific label. | Open the booking destination and confirm it shows the intended service. |
+| | | | |
+
 ## Test a ready-made website preview before paying
 
 Have your public business name, contact details and a photo you have permission to use. Pick a design, then open the personalized preview on a phone. Ask a colleague to find one next step without coaching them.

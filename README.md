@@ -20,6 +20,8 @@ Launch Automation builds websites, browser-based Experience Apps, membership pla
 
 Enter your current website address to see a home-page redesign preview on a laptop and phone, with two free preview revisions and an SEO report. No email or card is required for the preview. A finished website and full SEO work are available through a paid plan.
 
+Use the [homepage redesign buyer test](resources/service-website-buyer-test.md#review-a-free-homepage-redesign-before-ordering) to turn the preview and SEO report into specific changes to request and checks to run before launch.
+
 ## Explore our other tools
 
 - [Launch OS](https://launchautomation.ai/launch-os): customers, tasks, notes and follow-ups in one workspace, with an AI assistant and unlimited team members. The plan is 197 USD per month; connected AI-provider usage is billed separately.
